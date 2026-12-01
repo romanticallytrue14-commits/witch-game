@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 13,
+  "total_posts": 14,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -238,8 +238,28 @@
       ],
       "category": "news",
       "vk_post_id": 193,
+      "published_at": "2026-12-01T06:51:18.987751+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://motor.ru/news/yurist-raskryl-kogda-strakhovaya-dolzhna-uplatit-avtomobilistam-neustoiku-po-osago-01-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/yurist-raskryl-kogda-strakhovaya-dolzhna-uplatit-avtomobilistam-neustoiku-po-osago-01-12-2026.htm",
+      "guid": "https://motor.ru/news/yurist-raskryl-kogda-strakhovaya-dolzhna-uplatit-avtomobilistam-neustoiku-po-osago-01-12-2026.htm",
+      "title": "Юрист раскрыл, когда страховая должна уплатить автомобилистам неустойку по ОСАГО",
+      "tokens": [
+        "юрист",
+        "раскрыл",
+        "страхов",
+        "долж",
+        "уплати",
+        "автомоб",
+        "неустой",
+        "осаг"
+      ],
+      "category": "news",
+      "vk_post_id": 194,
       "photo_attached": true,
-      "published_at": "2026-12-01T06:51:18.987751+00:00"
+      "published_at": "2026-12-01T23:50:37.211879+00:00"
     }
   ]
 }
