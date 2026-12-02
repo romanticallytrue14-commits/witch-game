@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 14,
+  "total_posts": 15,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -258,8 +258,27 @@
       ],
       "category": "news",
       "vk_post_id": 194,
+      "published_at": "2026-12-01T23:50:37.211879+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmNuRlN1X1dLWGtJV09vOGtsdzVKbFpBeFJyaGxJYko4bk1ydjY1c0MwR1E5UlRCRExHRWxsNDRRWXVtYnlXUTFxaWt6aERMUlJEQkxpNkYtcjhsampReFJDRDlPRzBnWFI3QUdXeEVENTV6TGYxZjFWak1xTUVDUWdaa1lhVGFVRl9yTnJ4cGg4NmptbnlnUjc5eXNOcGFWaFczQWhPdHNlMFJjSTNmWTJtcw?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmNuRlN1X1dLWGtJV09vOGtsdzVKbFpBeFJyaGxJYko4bk1ydjY1c0MwR1E5UlRCRExHRWxsNDRRWXVtYnlXUTFxaWt6aERMUlJEQkxpNkYtcjhsampReFJDRDlPRzBnWFI3QUdXeEVENTV6TGYxZjFWak1xTUVDUWdaa1lhVGFVRl9yTnJ4cGg4NmptbnlnUjc5eXNOcGFWaFczQWhPdHNlMFJjSTNmWTJtcw",
+      "guid": "CBMiswFBVV95cUxNUmNuRlN1X1dLWGtJV09vOGtsdzVKbFpBeFJyaGxJYko4bk1ydjY1c0MwR1E5UlRCRExHRWxsNDRRWXVtYnlXUTFxaWt6aERMUlJEQkxpNkYtcjhsampReFJDRDlPRzBnWFI3QUdXeEVENTV6TGYxZjFWak1xTUVDUWdaa1lhVGFVRl9yTnJ4cGg4NmptbnlnUjc5eXNOcGFWaFczQWhPdHNlMFJjSTNmWTJtcw",
+      "title": "В \"Дроме\" назвали самые продаваемые за осень автомобили с пробегом в России",
+      "tokens": [
+        "дром",
+        "сам",
+        "продава",
+        "осень",
+        "автомоб",
+        "пробег",
+        "росси"
+      ],
+      "category": "tip",
+      "vk_post_id": 195,
       "photo_attached": true,
-      "published_at": "2026-12-01T23:50:37.211879+00:00"
+      "published_at": "2026-12-02T08:02:13.395861+00:00"
     }
   ]
 }
