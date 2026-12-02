@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 15,
+  "total_posts": 16,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -277,8 +277,27 @@
       ],
       "category": "tip",
       "vk_post_id": 195,
+      "published_at": "2026-12-02T08:02:13.395861+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://76.ru/text/incidents/2026/12/02/76805839/",
+      "normalized_url": "https://76.ru/text/incidents/2026/12/02/76805839",
+      "guid": "76805839",
+      "title": "«Часто там аварии»: в центре Ярославля случилось тройное ДТП",
+      "tokens": [
+        "част",
+        "авари",
+        "центр",
+        "ярослав",
+        "случило",
+        "тройн",
+        "дтп"
+      ],
+      "category": "local_76",
+      "vk_post_id": 196,
       "photo_attached": true,
-      "published_at": "2026-12-02T08:02:13.395861+00:00"
+      "published_at": "2026-12-02T13:54:34.430456+00:00"
     }
   ]
 }
