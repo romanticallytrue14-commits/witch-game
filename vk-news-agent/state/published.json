@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 18,
+  "total_posts": 19,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -334,8 +334,26 @@
       ],
       "category": "tip",
       "vk_post_id": 198,
+      "published_at": "2026-12-03T12:37:28.960626+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://76.ru/text/incidents/2026/12/03/76808481/",
+      "normalized_url": "https://76.ru/text/incidents/2026/12/03/76808481",
+      "guid": "76808481",
+      "title": "В Ярославской области спалили иномарку школьной учительницы",
+      "tokens": [
+        "ярослав",
+        "облас",
+        "спали",
+        "иномарк",
+        "школьно",
+        "учитель"
+      ],
+      "category": "local_76",
+      "vk_post_id": 199,
       "photo_attached": true,
-      "published_at": "2026-12-03T12:37:28.960626+00:00"
+      "published_at": "2026-12-03T18:09:58.915585+00:00"
     }
   ]
 }
