@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 17,
+  "total_posts": 18,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -316,8 +316,26 @@
       ],
       "category": "local_76",
       "vk_post_id": 197,
+      "published_at": "2026-12-03T05:03:40.273333+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://motor.ru/news/rossiyanam-rasskazali-kakie-poderzhannye-avtomobili-mozhno-kupit-vmesto-lada-azimut-03-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/rossiyanam-rasskazali-kakie-poderzhannye-avtomobili-mozhno-kupit-vmesto-lada-azimut-03-12-2026.htm",
+      "guid": "https://motor.ru/news/rossiyanam-rasskazali-kakie-poderzhannye-avtomobili-mozhno-kupit-vmesto-lada-azimut-03-12-2026.htm",
+      "title": "Россиянам рассказали, какие подержанные автомобили можно купить вместо Lada Azimut",
+      "tokens": [
+        "россиян",
+        "подержа",
+        "автомоб",
+        "купи",
+        "lada",
+        "azimut"
+      ],
+      "category": "tip",
+      "vk_post_id": 198,
       "photo_attached": true,
-      "published_at": "2026-12-03T05:03:40.273333+00:00"
+      "published_at": "2026-12-03T12:37:28.960626+00:00"
     }
   ]
 }
