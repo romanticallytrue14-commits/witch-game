@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 20,
+  "total_posts": 21,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -368,8 +368,26 @@
       ],
       "category": "local_76",
       "vk_post_id": 200,
+      "published_at": "2026-12-04T05:58:27.831433+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://www.kolesa.ru/article/avtoservis-samoobsluzivaniia-kak-sekonomit-na-remonte-i-cto-mozno-delat-samomu",
+      "normalized_url": "https://kolesa.ru/article/avtoservis-samoobsluzivaniia-kak-sekonomit-na-remonte-i-cto-mozno-delat-samomu",
+      "guid": "https://www.kolesa.ru/article/avtoservis-samoobsluzivaniia-kak-sekonomit-na-remonte-i-cto-mozno-delat-samomu",
+      "title": "Автосервис самообслуживания: как сэкономить на ремонте и что можно делать самому",
+      "tokens": [
+        "автосер",
+        "самообс",
+        "сэконом",
+        "ремонт",
+        "дела",
+        "сам"
+      ],
+      "category": "tip",
+      "vk_post_id": 201,
       "photo_attached": true,
-      "published_at": "2026-12-04T05:58:27.831433+00:00"
+      "published_at": "2026-12-04T19:05:03.199029+00:00"
     }
   ]
 }
