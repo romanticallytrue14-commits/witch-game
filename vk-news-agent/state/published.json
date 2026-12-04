@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 19,
+  "total_posts": 20,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -352,8 +352,24 @@
       ],
       "category": "local_76",
       "vk_post_id": 199,
+      "published_at": "2026-12-03T18:09:58.915585+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://76.ru/text/auto/2026/12/04/76809256/",
+      "normalized_url": "https://76.ru/text/auto/2026/12/04/76809256",
+      "guid": "76809256",
+      "title": "Для водителей придумали новый штраф: кто под угрозой",
+      "tokens": [
+        "водител",
+        "придума",
+        "штраф",
+        "угрозой"
+      ],
+      "category": "local_76",
+      "vk_post_id": 200,
       "photo_attached": true,
-      "published_at": "2026-12-03T18:09:58.915585+00:00"
+      "published_at": "2026-12-04T05:58:27.831433+00:00"
     }
   ]
 }
