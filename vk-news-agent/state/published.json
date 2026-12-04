@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 21,
+  "total_posts": 22,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -386,8 +386,27 @@
       ],
       "category": "tip",
       "vk_post_id": 201,
+      "published_at": "2026-12-04T19:05:03.199029+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://motor.ru/news/rossiyanam-nazvali-razmer-ezhemesyachnogo-platezha-za-lada-azimut-v-kredit-04-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/rossiyanam-nazvali-razmer-ezhemesyachnogo-platezha-za-lada-azimut-v-kredit-04-12-2026.htm",
+      "guid": "https://motor.ru/news/rossiyanam-nazvali-razmer-ezhemesyachnogo-platezha-za-lada-azimut-v-kredit-04-12-2026.htm",
+      "title": "Россиянам назвали размер ежемесячного платежа за Lada Azimut в кредит",
+      "tokens": [
+        "россиян",
+        "размер",
+        "ежемеся",
+        "платеж",
+        "lada",
+        "azimut",
+        "кредит"
+      ],
+      "category": "news",
+      "vk_post_id": 202,
       "photo_attached": true,
-      "published_at": "2026-12-04T19:05:03.199029+00:00"
+      "published_at": "2026-12-04T23:16:42.094328+00:00"
     }
   ]
 }
