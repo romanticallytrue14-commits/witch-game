@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 23,
+  "total_posts": 24,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -424,8 +424,29 @@
       ],
       "category": "local_76",
       "vk_post_id": 203,
+      "published_at": "2026-12-05T14:20:42.550496+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://5koleso.ru/content/privez-bmw-x7-iz-korei-s-probegom-menyayu-tolko-rashodniki-realnyj-otzyv-vladelcza/",
+      "normalized_url": "https://5koleso.ru/content/privez-bmw-x7-iz-korei-s-probegom-menyayu-tolko-rashodniki-realnyj-otzyv-vladelcza",
+      "guid": "https://5koleso.ru/?p=357776",
+      "title": "Привез BMW X7 из Кореи с пробегом, меняю только расходники: реальный отзыв владельца.",
+      "tokens": [
+        "привез",
+        "bmw",
+        "x7",
+        "коре",
+        "пробег",
+        "расходн",
+        "реальн",
+        "отзыв",
+        "владель"
+      ],
+      "category": "tip",
+      "vk_post_id": 204,
       "photo_attached": true,
-      "published_at": "2026-12-05T14:20:42.550496+00:00"
+      "published_at": "2026-12-05T18:51:32.592785+00:00"
     }
   ]
 }
