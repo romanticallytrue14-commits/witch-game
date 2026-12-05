@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 22,
+  "total_posts": 23,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -405,8 +405,27 @@
       ],
       "category": "news",
       "vk_post_id": 202,
+      "published_at": "2026-12-04T23:16:42.094328+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://76.ru/text/auto/2026/12/05/76812967/",
+      "normalized_url": "https://76.ru/text/auto/2026/12/05/76812967",
+      "guid": "76812967",
+      "title": "Очереди на АЗС — новая нормальность? Что говорят эксперты о ситуации с бензином",
+      "tokens": [
+        "очеред",
+        "азс",
+        "нормаль",
+        "говорят",
+        "эксперт",
+        "ситуаци",
+        "бензин"
+      ],
+      "category": "local_76",
+      "vk_post_id": 203,
       "photo_attached": true,
-      "published_at": "2026-12-04T23:16:42.094328+00:00"
+      "published_at": "2026-12-05T14:20:42.550496+00:00"
     }
   ]
 }
