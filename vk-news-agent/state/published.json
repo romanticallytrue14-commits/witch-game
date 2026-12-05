@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 24,
+  "total_posts": 25,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -445,8 +445,26 @@
       ],
       "category": "tip",
       "vk_post_id": 204,
+      "published_at": "2026-12-05T18:51:32.592785+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://76.ru/text/auto/2026/12/05/76813454/",
+      "normalized_url": "https://76.ru/text/auto/2026/12/05/76813454",
+      "guid": "76813454",
+      "title": "В Ярославле заметили опустевшие АЗС. Что говорят автомобилисты",
+      "tokens": [
+        "ярослав",
+        "замети",
+        "опустев",
+        "азс",
+        "говорят",
+        "автомоб"
+      ],
+      "category": "local_76",
+      "vk_post_id": 205,
       "photo_attached": true,
-      "published_at": "2026-12-05T18:51:32.592785+00:00"
+      "published_at": "2026-12-05T22:47:04.470509+00:00"
     }
   ]
 }
