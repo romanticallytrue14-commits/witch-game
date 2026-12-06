@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 25,
+  "total_posts": 26,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -463,8 +463,27 @@
       ],
       "category": "local_76",
       "vk_post_id": 205,
+      "published_at": "2026-12-05T22:47:04.470509+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://www.kolesa.ru/article/ot-granty-do-azimuta-obzor-sovremennyx-dvigatelei-avtomobilei-lada",
+      "normalized_url": "https://kolesa.ru/article/ot-granty-do-azimuta-obzor-sovremennyx-dvigatelei-avtomobilei-lada",
+      "guid": "https://www.kolesa.ru/article/ot-granty-do-azimuta-obzor-sovremennyx-dvigatelei-avtomobilei-lada",
+      "title": "От Гранты до Азимута: обзор современных двигателей автомобилей Lada",
+      "tokens": [
+        "грант",
+        "азимут",
+        "обзор",
+        "совреме",
+        "двигате",
+        "автомоб",
+        "lada"
+      ],
+      "category": "news",
+      "vk_post_id": 206,
       "photo_attached": true,
-      "published_at": "2026-12-05T22:47:04.470509+00:00"
+      "published_at": "2026-12-06T14:24:46.254627+00:00"
     }
   ]
 }
