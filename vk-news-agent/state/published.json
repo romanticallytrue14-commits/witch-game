@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 26,
+  "total_posts": 27,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -482,8 +482,26 @@
       ],
       "category": "news",
       "vk_post_id": 206,
+      "published_at": "2026-12-06T14:24:46.254627+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVWtpaDNza1UxQTVRQzBNeVhJdHVVNnpyNmRkRms4OXA3UWFBaFIzNUQtaVZNUW92YnlxdnNSa2VOUGJlLV9oSFBCbl9TZ0N3enZ0UTJsZFNqOWl1Y2lXWFBJaXNnZmROVFdWeUd4N2FyYVZBMzhUVWRraDkwVkNjS1NDUUJrUEtna2xaT2VKRXZGUy1MZjBv?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVWtpaDNza1UxQTVRQzBNeVhJdHVVNnpyNmRkRms4OXA3UWFBaFIzNUQtaVZNUW92YnlxdnNSa2VOUGJlLV9oSFBCbl9TZ0N3enZ0UTJsZFNqOWl1Y2lXWFBJaXNnZmROVFdWeUd4N2FyYVZBMzhUVWRraDkwVkNjS1NDUUJrUEtna2xaT2VKRXZGUy1MZjBv",
+      "guid": "CBMilwFBVV95cUxOVWtpaDNza1UxQTVRQzBNeVhJdHVVNnpyNmRkRms4OXA3UWFBaFIzNUQtaVZNUW92YnlxdnNSa2VOUGJlLV9oSFBCbl9TZ0N3enZ0UTJsZFNqOWl1Y2lXWFBJaXNnZmROVFdWeUd4N2FyYVZBMzhUVWRraDkwVkNjS1NDUUJrUEtna2xaT2VKRXZGUy1MZjBv",
+      "title": "Автоэксперт рассказал новосибирцам, как открыть замёрзшую дверцу машины",
+      "tokens": [
+        "автоэкс",
+        "новосиб",
+        "откры",
+        "замерзш",
+        "дверц",
+        "маши"
+      ],
+      "category": "tip",
+      "vk_post_id": 207,
       "photo_attached": true,
-      "published_at": "2026-12-06T14:24:46.254627+00:00"
+      "published_at": "2026-12-06T18:51:33.714646+00:00"
     }
   ]
 }
