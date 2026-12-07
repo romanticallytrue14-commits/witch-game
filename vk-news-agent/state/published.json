@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 28,
+  "total_posts": 29,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -520,8 +520,28 @@
       ],
       "category": "local_76",
       "vk_post_id": 208,
+      "published_at": "2026-12-07T16:57:49.747625+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://76.ru/text/transport/2026/12/06/76814526/",
+      "normalized_url": "https://76.ru/text/transport/2026/12/06/76814526",
+      "guid": "76814526",
+      "title": "«Только дизель». Ярославские автомобилисты снова заметили нули на табло АЗС",
+      "tokens": [
+        "дизель",
+        "ярослав",
+        "автомоб",
+        "снов",
+        "замети",
+        "нули",
+        "таб",
+        "азс"
+      ],
+      "category": "local_76",
+      "vk_post_id": 209,
       "photo_attached": true,
-      "published_at": "2026-12-07T16:57:49.747625+00:00"
+      "published_at": "2026-12-07T23:51:38.427732+00:00"
     }
   ]
 }
