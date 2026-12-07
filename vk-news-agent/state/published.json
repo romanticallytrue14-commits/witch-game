@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 27,
+  "total_posts": 28,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -500,8 +500,28 @@
       ],
       "category": "tip",
       "vk_post_id": 207,
+      "published_at": "2026-12-06T18:51:33.714646+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://76.ru/text/gorod/2026/12/07/76816243/",
+      "normalized_url": "https://76.ru/text/gorod/2026/12/07/76816243",
+      "guid": "76816243",
+      "title": "«Вернулись очереди»: вереница из машин выстроилась на АЗС в Ярославской области",
+      "tokens": [
+        "вернули",
+        "очеред",
+        "верениц",
+        "машин",
+        "выстрои",
+        "азс",
+        "ярослав",
+        "облас"
+      ],
+      "category": "local_76",
+      "vk_post_id": 208,
       "photo_attached": true,
-      "published_at": "2026-12-06T18:51:33.714646+00:00"
+      "published_at": "2026-12-07T16:57:49.747625+00:00"
     }
   ]
 }
