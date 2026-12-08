@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 30,
+  "total_posts": 31,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -558,8 +558,27 @@
       ],
       "category": "tip",
       "vk_post_id": 210,
+      "published_at": "2026-12-08T05:02:42.760045+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://76.ru/text/transport/2026/12/08/76819013/",
+      "normalized_url": "https://76.ru/text/transport/2026/12/08/76819013",
+      "guid": "76819013",
+      "title": "«Простоял». Ярославский блогер попал в очередь на крупной АЗС",
+      "tokens": [
+        "простоя",
+        "ярослав",
+        "блогер",
+        "попал",
+        "очередь",
+        "крупной",
+        "азс"
+      ],
+      "category": "local_76",
+      "vk_post_id": 211,
       "photo_attached": true,
-      "published_at": "2026-12-08T05:02:42.760045+00:00"
+      "published_at": "2026-12-08T16:43:21.783937+00:00"
     }
   ]
 }
