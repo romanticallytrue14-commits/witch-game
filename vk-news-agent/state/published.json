@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 29,
+  "total_posts": 30,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -540,8 +540,26 @@
       ],
       "category": "local_76",
       "vk_post_id": 209,
+      "published_at": "2026-12-07T23:51:38.427732+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40WXhqMnVCdmFrNkg3b05ab0RXT2xZbVlac3FDWkR3SkdCNGgyNlJKSnk4VlR6QUJWYWFzaVRtRkFkV1NISU1sUm05OA?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40WXhqMnVCdmFrNkg3b05ab0RXT2xZbVlac3FDWkR3SkdCNGgyNlJKSnk4VlR6QUJWYWFzaVRtRkFkV1NISU1sUm05OA",
+      "guid": "CBMiS0FVX3lxTE40WXhqMnVCdmFrNkg3b05ab0RXT2xZbVlac3FDWkR3SkdCNGgyNlJKSnk4VlR6QUJWYWFzaVRtRkFkV1NISU1sUm05OA",
+      "title": "Запах бензина в салоне – это опасно: автоэксперт объяснил риски",
+      "tokens": [
+        "зап",
+        "бензи",
+        "салон",
+        "опас",
+        "автоэкс",
+        "риск"
+      ],
+      "category": "tip",
+      "vk_post_id": 210,
       "photo_attached": true,
-      "published_at": "2026-12-07T23:51:38.427732+00:00"
+      "published_at": "2026-12-08T05:02:42.760045+00:00"
     }
   ]
 }
