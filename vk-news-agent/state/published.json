@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 31,
+  "total_posts": 32,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -577,8 +577,26 @@
       ],
       "category": "local_76",
       "vk_post_id": 211,
+      "published_at": "2026-12-08T16:43:21.783937+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://motor.ru/news/lada-iskra-poluchila-novyi-dvigatel-ot-krossovera-azimut-08-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/lada-iskra-poluchila-novyi-dvigatel-ot-krossovera-azimut-08-12-2026.htm",
+      "guid": "https://motor.ru/news/lada-iskra-poluchila-novyi-dvigatel-ot-krossovera-azimut-08-12-2026.htm",
+      "title": "Lada Iskra получила новый двигатель от кроссовера Azimut",
+      "tokens": [
+        "lada",
+        "iskra",
+        "получи",
+        "двигате",
+        "кроссов",
+        "azimut"
+      ],
+      "category": "news",
+      "vk_post_id": 213,
       "photo_attached": true,
-      "published_at": "2026-12-08T16:43:21.783937+00:00"
+      "published_at": "2026-12-08T21:57:45.564744+00:00"
     }
   ]
 }
