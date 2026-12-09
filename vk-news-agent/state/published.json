@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 33,
+  "total_posts": 34,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -619,8 +619,27 @@
       ],
       "category": "tip",
       "vk_post_id": 214,
+      "published_at": "2026-12-09T01:53:34.912944+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://76.ru/text/auto/2026/12/09/76822351/",
+      "normalized_url": "https://76.ru/text/auto/2026/12/09/76822351",
+      "guid": "76822351",
+      "title": "Губернатор Ярославской области высказался о ситуации с бензином в регионе",
+      "tokens": [
+        "губерна",
+        "ярослав",
+        "облас",
+        "высказа",
+        "ситуаци",
+        "бензин",
+        "регион"
+      ],
+      "category": "local_76",
+      "vk_post_id": 215,
       "photo_attached": true,
-      "published_at": "2026-12-09T01:53:34.912944+00:00"
+      "published_at": "2026-12-09T18:57:40.810130+00:00"
     }
   ]
 }
