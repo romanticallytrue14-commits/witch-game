@@ -6,6 +6,7 @@ const path = require("node:path");
 const Engine = require("../dnb-machine/engine.js");
 const Audio = require("../dnb-machine/audio.js");
 const Wav = require("../dnb-machine/wav.js");
+const SingleFile = require("../dnb-machine/build-single.js");
 
 const root = path.resolve(__dirname, "..", "dnb-machine");
 const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
@@ -288,6 +289,29 @@ test("CSS keeps the neon identity and mobile touch sizing", () => {
   assert.ok(css.includes("prefers-reduced-motion"));
   assert.ok(css.includes("touch-action: manipulation"));
   assert.equal(/@import|url\(/.test(css.replace(/url\([^)]*\)/g, (match) => match)), false, "no external CSS resources");
+});
+
+test("single-file build is up to date and fully standalone", () => {
+  const built = SingleFile.build();
+  const committed = read(SingleFile.OUTPUT);
+  assert.equal(committed, built, "run `node dnb-machine/build-single.js` to refresh the single-file build");
+  assert.ok(!/<script src=/.test(committed), "no external scripts");
+  assert.ok(!/<link[^>]+href="(?!data:)/.test(committed), "no external link targets");
+  assert.ok(!committed.includes("manifest.webmanifest"), "no manifest reference");
+  assert.ok(!committed.includes('href="../"'), "no parent-folder link");
+  assert.ok(!committed.includes("serviceWorker"), "no service worker inside a single file");
+  assert.ok(!committed.includes("icons/icon"), "icons are embedded");
+  for (const file of ["engine.js", "wav.js", "audio.js", "app.js"]) {
+    assert.ok(committed.includes('data-source="' + file + '"'), `inlined ${file}`);
+  }
+  assert.ok(committed.includes("DnbEngine") && committed.includes("NeonAudio"));
+  assert.ok(committed.includes("neonbreaks-state-v1"));
+  assert.ok(committed.includes("<style>"));
+  assert.ok(committed.includes("data:image/png;base64,"));
+  assert.ok(committed.includes("--magenta"));
+  assert.ok(committed.includes("Этот файл работает без интернета"));
+  assert.ok(Buffer.byteLength(committed) > 120 * 1024);
+  assert.ok(Buffer.byteLength(committed) < 600 * 1024);
 });
 
 test("UI copy explains the gesture model in Russian", () => {
