@@ -944,7 +944,11 @@
 
   function revealInstallCta() {
     const cta = $("#installCta");
-    if (!cta || isStandalone() || installDismissed()) return;
+    if (!cta) return;
+    if (isStandalone() || installDismissed()) {
+      cta.hidden = true;
+      return;
+    }
     cta.hidden = false;
     cta.classList.add("is-fresh");
     window.setTimeout(() => cta.classList.remove("is-fresh"), 6200);
