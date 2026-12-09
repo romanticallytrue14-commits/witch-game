@@ -1,11 +1,13 @@
 # Ведьмина лавка — v2.0
 
-> В репозитории есть две игры и две музыкальные веб-приложения:
+> В репозитории есть две игры и три музыкальных веб-приложения:
 > - **[Пицца апокалипсиса](pizza-apocalypse/)** — гонки на выживание с пицца-пушкой,
 >   нитро и зомби-такси.
 > - **[Witchbeat](drum-machine/)** — карманный секвенсор: 16 шагов в одну линию,
 >   десять инструментальных дорожек, TB-303 и экспорт трека в WAV.
 > - **[Witchwave](modular-synth/)** — модульный синтезатор для телефона.
+> - **[NEON BREAKS](dnb-machine/)** — карманная drum & bass машина: брейкбит,
+>   рис-бас, саб и рейв-стэбы, паттерны A/B и экспорт в WAV.
 - **[Яйца для волка](egg-game/)** — лови падающие яйца корзиной в стиле Game & Watch.
 > - **[Греем Мотор — ИИ-агент и оформление ВК](vk-news-agent/)** — автономный облачный новостной агент и брендинг для группы `vk.ru/greem_motor` (поиск автоновостей, ИИ-посты и автопостинг через GitHub Actions).
 > - **«Ведьмина лавка»** ниже полностью сохранена без изменений.
@@ -13,7 +15,8 @@
 > Постоянные ссылки: [Пицца апокалипсиса](https://romanticallytrue14-commits.github.io/witch-game/pizza-apocalypse/)
 > · [Witchbeat](https://romanticallytrue14-commits.github.io/witch-game/drum-machine/)
 > · [Witchwave](https://romanticallytrue14-commits.github.io/witch-game/modular-synth/)
-> · [Яйца для волка](https://romanticallytrue14-commits.github.io/witch-game/egg-game/).
+> · [Яйца для волка](https://romanticallytrue14-commits.github.io/witch-game/egg-game/)
+> · [NEON BREAKS](https://romanticallytrue14-commits.github.io/witch-game/dnb-machine/).
 
 Небольшая браузерная игра без сборки и зависимостей: ведьма варит зелья для гостей
 у края тёмного леса. Открывается двойным кликом по `index.html` или через любой

@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#06040d">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="NEON BREAKS — карманная drum & bass машина: 10 синтезированных дорожек, два паттерна A/B, рис-бас, саб, стэбы и экспорт в WAV.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Neon Breaks">
+  <title>NEON BREAKS — drum & bass машина</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="../" aria-label="NEON BREAKS — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44" fill="none">
+            <rect x="2" y="2" width="40" height="40" rx="13" fill="#0b0716" stroke="#3a2b55" stroke-width="1.5"/>
+            <rect x="10" y="11" width="6.5" height="6.5" rx="2" fill="#4ef0ff"/>
+            <rect x="18.75" y="11" width="6.5" height="6.5" rx="2" fill="#241a38"/>
+            <rect x="27.5" y="11" width="6.5" height="6.5" rx="2" fill="#ff2ec4"/>
+            <rect x="10" y="19.75" width="6.5" height="6.5" rx="2" fill="#241a38"/>
+            <rect x="18.75" y="19.75" width="6.5" height="6.5" rx="2" fill="#c6ff4e"/>
+            <rect x="27.5" y="19.75" width="6.5" height="6.5" rx="2" fill="#241a38"/>
+            <rect x="10" y="28.5" width="6.5" height="6.5" rx="2" fill="#241a38"/>
+            <rect x="18.75" y="28.5" width="6.5" height="6.5" rx="2" fill="#b78bff"/>
+            <rect x="27.5" y="28.5" width="6.5" height="6.5" rx="2" fill="#241a38"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <strong>NEON BREAKS</strong>
+          <small>DRUM &amp; BASS MACHINE</small>
+        </span>
+      </a>
+      <div class="topbar-right">
+        <span id="saveStatus" class="save-status" role="status"><i></i><span>ГОТОВО</span></span>
+        <button id="installBtn" class="icon-btn" type="button" aria-label="Как установить приложение на телефон">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="5.5" y="2.5" width="9" height="15" rx="2.4"/><path d="M8.6 15.2h2.8"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="studio">
+      <section class="hero" aria-labelledby="pageTitle">
+        <div class="hero-copy">
+          <p class="eyebrow"><i></i> 174 BPM · СИНТЕЗ · 2 ПАТТЕРНА</p>
+          <h1 id="pageTitle">Брейк<br><em>из неона.</em></h1>
+          <p class="lead">Собери трек в стиле drum &amp; bass прямо на телефоне: брейкбит, рис-бас, саб и рейв-стэбы — без сэмплов и загрузок.</p>
+        </div>
+        <div class="scope-wrap">
+          <canvas id="scope" class="scope" aria-hidden="true"></canvas>
+          <div class="scope-caption"><span>СПЕКТР</span><span id="scopeState">ОЖИДАНИЕ</span></div>
+        </div>
+      </section>
+
+      <section class="transport" aria-label="Транспорт">
+        <button id="playBtn" class="play-btn" type="button" aria-pressed="false" aria-label="Играть">
+          <span class="play-glyph" aria-hidden="true">
+            <svg class="icon-play" viewBox="0 0 24 24"><path d="M8 5.2c0-.9 1-1.4 1.7-.9l9.3 6.1c.7.5.7 1.5 0 2l-9.3 6.1c-.8.5-1.7 0-1.7-.9V5.2Z"/></svg>
+            <svg class="icon-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2.4"/></svg>
+          </span>
+          <span id="playLabel">ИГРАТЬ</span>
+        </button>
+
+        <div class="tempo">
+          <div class="tempo-head">
+            <label for="bpmRange">ТЕМП</label>
+            <output id="bpmValue" for="bpmRange">174</output>
+            <span class="unit">BPM</span>
+            <button id="tapBtn" class="tap-btn" type="button">TAP</button>
+          </div>
+          <div class="tempo-row">
+            <button id="bpmDown" class="stepper" type="button" aria-label="Медленнее">−</button>
+            <input id="bpmRange" class="range" type="range" min="150" max="185" step="1" value="174" aria-label="Темп в BPM">
+            <button id="bpmUp" class="stepper" type="button" aria-label="Быстрее">+</button>
+          </div>
+        </div>
+
+        <div class="readout">
+          <div class="bar-lights" id="barLights" aria-hidden="true">
+            <i data-light="a">A</i><i data-light="b">B</i>
+          </div>
+          <strong id="stepReadout">—<i>/16</i></strong>
+          <span id="playState" class="play-state">ГОТОВ</span>
+        </div>
+      </section>
+
+      <section class="panel grooves" aria-labelledby="grooveTitle">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">ГОТОВЫЕ НАПРАВЛЕНИЯ</p>
+            <h2 id="grooveTitle">Выбери грув</h2>
+          </div>
+          <div class="bank-switch" role="group" aria-label="Паттерн для редактирования">
+            <button class="bank-btn is-on" type="button" data-bank="a" aria-pressed="true">A</button>
+            <button class="bank-btn" type="button" data-bank="b" aria-pressed="false">B</button>
+            <button id="chainBtn" class="chain-btn is-on" type="button" aria-pressed="true" title="Играть A, затем B">
+              <span aria-hidden="true">A→B</span>
+            </button>
+          </div>
+        </div>
+        <div id="presetList" class="chips" role="group" aria-label="Пресеты"></div>
+        <p id="presetInfo" class="panel-note">Пресет загружает паттерны A и B. Правки сохраняются автоматически.</p>
+      </section>
+
+      <section class="panel sequencer" aria-labelledby="seqTitle">
+        <div class="panel-head seq-head">
+          <div>
+            <p class="eyebrow">СЕКВЕНСОР · <span id="bankLabel">ПАТТЕРН A</span></p>
+            <h2 id="seqTitle">16 шагов</h2>
+          </div>
+          <div class="legend" aria-hidden="true">
+            <span><i class="dot hard"></i>УДАР</span>
+            <span><i class="dot soft"></i>ПРИЗРАК</span>
+          </div>
+        </div>
+
+        <div class="grid" role="group" aria-label="Сетка шагов">
+          <div class="grid-corner" aria-hidden="true">ДОРОЖКА</div>
+          <div id="ruler" class="ruler" aria-hidden="true"></div>
+          <div id="laneList" class="lanes"></div>
+        </div>
+
+        <div class="seq-footer">
+          <span><b>ТАП</b> — вкл · призрак · выкл</span>
+          <span><b>УДЕРЖИВАЙ</b> нотный шаг — питч</span>
+        </div>
+      </section>
+
+      <div class="toolbar" role="group" aria-label="Действия с паттерном">
+        <button id="randomBtn" class="tool" type="button"><span aria-hidden="true">✳</span> СЛУЧАЙНЫЙ</button>
+        <button id="undoBtn" class="tool" type="button" disabled><span aria-hidden="true">↶</span> ОТМЕНА</button>
+        <button id="clearBtn" class="tool" type="button">ОЧИСТИТЬ</button>
+        <button id="wavBtn" class="tool wav-tool" type="button" aria-label="Экспортировать трек в WAV">
+          <span aria-hidden="true">↓</span><span id="wavLabel">WAV</span>
+        </button>
+      </div>
+
+      <section class="panel macros" aria-labelledby="macroTitle">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">ТЕМБР И ГРУВ</p>
+            <h2 id="macroTitle">Настрой звук</h2>
+          </div>
+          <span class="knob-mark" aria-hidden="true">◉</span>
+        </div>
+        <div class="macro-grid">
+          <div class="macro">
+            <div class="macro-head"><label for="cutoffRange">РИС · ФИЛЬТР</label><output id="cutoffValue" for="cutoffRange">1.1 kHz</output></div>
+            <input id="cutoffRange" class="range" type="range" min="120" max="6000" step="10" value="1100">
+            <div class="range-caps"><span>ТЕМНЕЕ</span><span>ЯРЧЕ</span></div>
+          </div>
+          <div class="macro">
+            <div class="macro-head"><label for="detuneRange">РИС · ДЕТЮН</label><output id="detuneValue" for="detuneRange">22</output></div>
+            <input id="detuneRange" class="range" type="range" min="0" max="60" step="1" value="22">
+            <div class="range-caps"><span>УЗКО</span><span>ШИРОКО</span></div>
+          </div>
+          <div class="macro">
+            <div class="macro-head"><label for="driveRange">ДРАЙВ</label><output id="driveValue" for="driveRange">38%</output></div>
+            <input id="driveRange" class="range" type="range" min="0" max="100" step="1" value="38">
+            <div class="range-caps"><span>ЧИСТО</span><span>ЗЛО</span></div>
+          </div>
+          <div class="macro">
+            <div class="macro-head"><label for="delayRange">ДИЛЕЙ · СТЭБ</label><output id="delayValue" for="delayRange">26%</output></div>
+            <input id="delayRange" class="range" type="range" min="0" max="100" step="1" value="26">
+            <div class="range-caps"><span>СУХО</span><span>ЭХО</span></div>
+          </div>
+          <div class="macro">
+            <div class="macro-head"><label for="spaceRange">ПРОСТОР</label><output id="spaceValue" for="spaceRange">42%</output></div>
+            <input id="spaceRange" class="range" type="range" min="0" max="100" step="1" value="42">
+            <div class="range-caps"><span>БЛИЗКО</span><span>ДАЛЕКО</span></div>
+          </div>
+          <div class="macro">
+            <div class="macro-head"><label for="swingRange">СВИНГ</label><output id="swingValue" for="swingRange">16%</output></div>
+            <input id="swingRange" class="range" type="range" min="0" max="40" step="1" value="16">
+            <div class="range-caps"><span>РОВНО</span><span>КАЧ</span></div>
+          </div>
+          <div class="macro">
+            <div class="macro-head"><label for="masterRange">ГРОМКОСТЬ</label><output id="masterValue" for="masterRange">80%</output></div>
+            <input id="masterRange" class="range" type="range" min="0" max="100" step="1" value="80">
+            <div class="range-caps"><span>ТИШЕ</span><span>ГРОМЧЕ</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel tips" aria-labelledby="tipsTitle">
+        <p class="eyebrow">ШПАРГАЛКА</p>
+        <h2 id="tipsTitle">Как собрать брейк</h2>
+        <ol class="tips-list">
+          <li><b>01</b><span>Бочка на первый шаг, снейр — на четвёртый и двенадцатый. Это скелет брейка.</span></li>
+          <li><b>02</b><span>Добавь «призрачные» снейры между ударами — так рождается кач.</span></li>
+          <li><b>03</b><span>Паттерн A — основа, B — вариация с филлом. Включи A→B для развития.</span></li>
+          <li><b>04</b><span>В «Тембре» фильтр риса и детюн делают бас злым или тёплым.</span></li>
+        </ol>
+      </section>
+
+      <footer class="footer">
+        <span>NEON BREAKS <i>·</i> СИНТЕЗ БЕЗ СЭМПЛОВ</span>
+        <span><i class="led"></i> РАБОТАЕТ ОФЛАЙН</span>
+      </footer>
+    </main>
+  </div>
+
+  <dialog id="installDialog" class="install-dialog" aria-labelledby="installTitle">
+    <form method="dialog" class="dialog-card">
+      <button class="dialog-close" type="submit" aria-label="Закрыть">×</button>
+      <p class="eyebrow"><i></i> НА ГЛАВНЫЙ ЭКРАН</p>
+      <h2 id="installTitle">NEON BREAKS<br><em>в кармане.</em></h2>
+      <p class="dialog-lead">Приложение работает без интернета, а паттерны сохраняются на устройстве.</p>
+      <div class="install-steps">
+        <section><strong>iPhone / iPad</strong><span>Safari → «Поделиться» → «На экран Домой».</span></section>
+        <section><strong>Android</strong><span>Chrome → меню ⋮ → «Установить приложение».</span></section>
+      </div>
+      <button class="dialog-done" type="submit">ПОНЯТНО</button>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="engine.js"></script>
+  <script src="wav.js"></script>
+  <script src="audio.js"></script>
+  <script src="app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
+      window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(() => {}));
+    }
+  </script>
+</body>
+</html>
