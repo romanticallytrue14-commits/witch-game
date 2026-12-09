@@ -266,6 +266,7 @@ test("PWA shell is complete and fully local", () => {
   assert.equal(manifest.orientation, "portrait");
   assert.ok(manifest.name.includes("NEON BREAKS"));
   assert.ok(html.includes('href="neon-breaks.html" download="neon-breaks.html"'), "index.html offers the single-file download");
+  assert.ok(html.includes('id="installCta"') && html.includes('id="installCtaBtn"'), "index.html shows the install call-to-action");
   assert.ok(exists("neon-breaks.html"), "single-file edition should ship with the app");
   for (const icon of manifest.icons) {
     assert.ok(exists(icon.src), `${icon.src} should exist`);
@@ -302,6 +303,8 @@ test("single-file build is up to date and fully standalone", () => {
   assert.ok(!committed.includes("manifest.webmanifest"), "no manifest reference");
   assert.ok(!committed.includes('href="../"'), "no parent-folder link");
   assert.ok(!committed.includes('href="neon-breaks.html"'), "no link to the multi-file edition");
+  assert.ok(!committed.includes('<section id="installCta"'), "no install call-to-action in one file");
+  assert.ok(!committed.includes('<button id="installCtaBtn"'), "no install button in one file");
   assert.equal((committed.match(/data-download-self/g) || []).length, 3, "two self-download buttons plus the app binding");
   assert.ok(!committed.includes("serviceWorker"), "no service worker inside a single file");
   assert.ok(!committed.includes("icons/icon"), "icons are embedded");

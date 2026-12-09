@@ -61,6 +61,12 @@ function build() {
     );
   }
 
+  // One file cannot be installed as a PWA, so the install call-to-action is dropped.
+  html = html.replace(/\n\s*<section id="installCta"[\s\S]*?<\/section>\n/, "\n");
+  if (html.includes('id="installCta"')) {
+    throw new Error("install call-to-action leaked into the single-file build");
+  }
+
   // Download links become "save this document" buttons inside the single file.
   for (const className of ["file-link", "dialog-download"]) {
     const pattern = new RegExp(

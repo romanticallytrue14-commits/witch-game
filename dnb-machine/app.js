@@ -5,6 +5,7 @@
   const Neon = window.NeonAudio;
   const $ = (selector, root = document) => root.querySelector(selector);
   const STORAGE_KEY = "neonbreaks-state-v1";
+  const INSTALL_DISMISS_KEY = "neonbreaks-install-dismissed-v1";
   const HISTORY_LIMIT = 40;
   const SCHEDULER_MS = 25;
   const LOOKAHEAD = 0.26;
@@ -917,6 +918,38 @@
 
   /* ---------- install ---------- */
 
+  function isStandalone() {
+    try {
+      return (
+        window.matchMedia("(display-mode: standalone)").matches ||
+        window.navigator.standalone === true
+      );
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function installDismissed() {
+    try {
+      return localStorage.getItem(INSTALL_DISMISS_KEY) === "1";
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function hideInstallCta() {
+    const cta = $("#installCta");
+    if (cta) cta.hidden = true;
+  }
+
+  function revealInstallCta() {
+    const cta = $("#installCta");
+    if (!cta || isStandalone() || installDismissed()) return;
+    cta.hidden = false;
+    cta.classList.add("is-fresh");
+    window.setTimeout(() => cta.classList.remove("is-fresh"), 6200);
+  }
+
   function openInstallDialog() {
     const dialog = $("#installDialog");
     if (typeof dialog.showModal === "function") dialog.showModal();
@@ -933,7 +966,9 @@
     try {
       await prompt.prompt();
       const choice = await prompt.userChoice;
-      showToast(choice && choice.outcome === "accepted" ? "NEON BREAKS устанавливается" : "Можно установить позже");
+      const accepted = choice && choice.outcome === "accepted";
+      if (accepted) hideInstallCta();
+      showToast(accepted ? "NEON BREAKS устанавливается" : "Можно установить позже");
     } catch (_) {
       openInstallDialog();
     }
@@ -1051,6 +1086,18 @@
       button.addEventListener("click", downloadSelf);
     });
 
+    const ctaButton = $("#installCtaBtn");
+    if (ctaButton) ctaButton.addEventListener("click", handleInstall);
+    const ctaClose = $("#installCtaClose");
+    if (ctaClose) {
+      ctaClose.addEventListener("click", () => {
+        try {
+          localStorage.setItem(INSTALL_DISMISS_KEY, "1");
+        } catch (_) {}
+        hideInstallCta();
+      });
+    }
+
     const dialog = $("#installDialog");
     dialog.addEventListener("click", (event) => {
       if (event.target === dialog) dialog.close();
@@ -1059,8 +1106,12 @@
     window.addEventListener("beforeinstallprompt", (event) => {
       event.preventDefault();
       installPrompt = event;
+      revealInstallCta();
     });
-    window.addEventListener("appinstalled", () => showToast("NEON BREAKS добавлен на главный экран"));
+    window.addEventListener("appinstalled", () => {
+      hideInstallCta();
+      showToast("NEON BREAKS добавлен на главный экран");
+    });
 
     window.addEventListener("pagehide", saveNow);
     document.addEventListener("visibilitychange", () => {
@@ -1099,4 +1150,5 @@
   el.undoBtn.disabled = true;
   setSaveStatus("", STORAGE.restored ? "СОХРАНЕНО" : "ГОТОВО");
   bind();
+  revealInstallCta();
 })();

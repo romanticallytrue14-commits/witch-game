@@ -924,6 +924,102 @@ input[type="range"].range::-moz-range-thumb {
   letter-spacing: 0.04em;
 }
 
+[hidden] { display: none !important; }
+
+.install-cta {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 12px;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 46, 196, 0.38);
+  background:
+    radial-gradient(120% 140% at 0% 0%, rgba(255, 46, 196, 0.16), transparent 60%),
+    radial-gradient(120% 140% at 100% 100%, rgba(78, 240, 255, 0.12), transparent 60%),
+    rgba(12, 7, 24, 0.8);
+  box-shadow: 0 14px 36px rgba(4, 2, 10, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+.install-cta-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  border: 1px solid rgba(78, 240, 255, 0.4);
+  background: rgba(78, 240, 255, 0.09);
+  color: var(--cyan);
+}
+.install-cta-icon svg { width: 20px; height: 20px; }
+.install-cta-copy {
+  display: grid;
+  gap: 2px;
+  flex: 1 1 150px;
+  min-width: 0;
+  padding-right: 18px;
+}
+.install-cta-copy strong {
+  font-size: 10.5px;
+  font-weight: 900;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+.install-cta-copy span {
+  font-size: 9.5px;
+  line-height: 1.35;
+  color: var(--dim);
+  font-weight: 600;
+}
+.install-cta-btn {
+  flex: none;
+  margin-left: auto;
+  min-height: 40px;
+  padding: 10px 15px;
+  border: 0;
+  border-radius: 11px;
+  background: linear-gradient(120deg, var(--cyan), var(--magenta));
+  color: #0a0614;
+  font-family: inherit;
+  font-size: 9.5px;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 10px 26px rgba(78, 240, 255, 0.22);
+  transition: transform 0.14s, box-shadow 0.16s, filter 0.16s;
+}
+.install-cta-btn:hover { filter: brightness(1.06); box-shadow: 0 12px 30px rgba(255, 46, 196, 0.28); }
+.install-cta-btn:active { transform: scale(0.97); }
+.install-cta-close {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  width: 26px;
+  height: 26px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--dim);
+  font-family: inherit;
+  font-size: 17px;
+  line-height: 1;
+  cursor: pointer;
+}
+.install-cta-close:hover { color: var(--text); background: rgba(255, 255, 255, 0.06); }
+.install-cta.is-fresh { animation: ctaGlow 2.6s ease-in-out 0.4s 2; }
+@media (max-width: 380px) {
+  .install-cta-copy { padding-right: 14px; }
+  .install-cta-btn { flex: 1 0 100%; margin-left: 0; }
+}
+@keyframes ctaGlow {
+  0%, 100% { box-shadow: 0 14px 36px rgba(4, 2, 10, 0.5), 0 0 0 rgba(255, 46, 196, 0); }
+  50% { box-shadow: 0 14px 36px rgba(4, 2, 10, 0.5), 0 0 26px rgba(255, 46, 196, 0.34); }
+}
+
 .download-row {
   display: flex;
   flex-wrap: wrap;
@@ -2721,6 +2817,7 @@ input[type="range"].range::-moz-range-thumb {
   const Neon = window.NeonAudio;
   const $ = (selector, root = document) => root.querySelector(selector);
   const STORAGE_KEY = "neonbreaks-state-v1";
+  const INSTALL_DISMISS_KEY = "neonbreaks-install-dismissed-v1";
   const HISTORY_LIMIT = 40;
   const SCHEDULER_MS = 25;
   const LOOKAHEAD = 0.26;
@@ -3633,6 +3730,38 @@ input[type="range"].range::-moz-range-thumb {
 
   /* ---------- install ---------- */
 
+  function isStandalone() {
+    try {
+      return (
+        window.matchMedia("(display-mode: standalone)").matches ||
+        window.navigator.standalone === true
+      );
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function installDismissed() {
+    try {
+      return localStorage.getItem(INSTALL_DISMISS_KEY) === "1";
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function hideInstallCta() {
+    const cta = $("#installCta");
+    if (cta) cta.hidden = true;
+  }
+
+  function revealInstallCta() {
+    const cta = $("#installCta");
+    if (!cta || isStandalone() || installDismissed()) return;
+    cta.hidden = false;
+    cta.classList.add("is-fresh");
+    window.setTimeout(() => cta.classList.remove("is-fresh"), 6200);
+  }
+
   function openInstallDialog() {
     const dialog = $("#installDialog");
     if (typeof dialog.showModal === "function") dialog.showModal();
@@ -3649,7 +3778,9 @@ input[type="range"].range::-moz-range-thumb {
     try {
       await prompt.prompt();
       const choice = await prompt.userChoice;
-      showToast(choice && choice.outcome === "accepted" ? "NEON BREAKS устанавливается" : "Можно установить позже");
+      const accepted = choice && choice.outcome === "accepted";
+      if (accepted) hideInstallCta();
+      showToast(accepted ? "NEON BREAKS устанавливается" : "Можно установить позже");
     } catch (_) {
       openInstallDialog();
     }
@@ -3767,6 +3898,18 @@ input[type="range"].range::-moz-range-thumb {
       button.addEventListener("click", downloadSelf);
     });
 
+    const ctaButton = $("#installCtaBtn");
+    if (ctaButton) ctaButton.addEventListener("click", handleInstall);
+    const ctaClose = $("#installCtaClose");
+    if (ctaClose) {
+      ctaClose.addEventListener("click", () => {
+        try {
+          localStorage.setItem(INSTALL_DISMISS_KEY, "1");
+        } catch (_) {}
+        hideInstallCta();
+      });
+    }
+
     const dialog = $("#installDialog");
     dialog.addEventListener("click", (event) => {
       if (event.target === dialog) dialog.close();
@@ -3775,8 +3918,12 @@ input[type="range"].range::-moz-range-thumb {
     window.addEventListener("beforeinstallprompt", (event) => {
       event.preventDefault();
       installPrompt = event;
+      revealInstallCta();
     });
-    window.addEventListener("appinstalled", () => showToast("NEON BREAKS добавлен на главный экран"));
+    window.addEventListener("appinstalled", () => {
+      hideInstallCta();
+      showToast("NEON BREAKS добавлен на главный экран");
+    });
 
     window.addEventListener("pagehide", saveNow);
     document.addEventListener("visibilitychange", () => {
@@ -3815,6 +3962,7 @@ input[type="range"].range::-moz-range-thumb {
   el.undoBtn.disabled = true;
   setSaveStatus("", STORAGE.restored ? "СОХРАНЕНО" : "ГОТОВО");
   bind();
+  revealInstallCta();
 })();
   </script>
 </body>
