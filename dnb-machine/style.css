@@ -907,6 +907,57 @@ input[type="range"].range::-moz-range-thumb {
   letter-spacing: 0.04em;
 }
 
+.download-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px dashed rgba(78, 240, 255, 0.3);
+  background: rgba(78, 240, 255, 0.05);
+}
+.file-link,
+.dialog-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 13px;
+  border-radius: 11px;
+  border: 1px solid rgba(78, 240, 255, 0.4);
+  background: rgba(78, 240, 255, 0.1);
+  color: var(--cyan);
+  font-size: 9.5px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.16s, box-shadow 0.16s;
+}
+.file-link:hover,
+.dialog-download:hover {
+  background: rgba(78, 240, 255, 0.18);
+  box-shadow: 0 0 18px rgba(78, 240, 255, 0.2);
+}
+.file-link span,
+.dialog-download span {
+  font-size: 13px;
+  line-height: 1;
+}
+.download-note {
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: var(--dim);
+  text-transform: uppercase;
+}
+.dialog-download {
+  justify-self: start;
+  margin: 2px 0;
+}
 .footer {
   display: flex;
   flex-wrap: wrap;

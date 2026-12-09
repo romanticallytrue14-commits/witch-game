@@ -924,6 +924,57 @@ input[type="range"].range::-moz-range-thumb {
   letter-spacing: 0.04em;
 }
 
+.download-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px dashed rgba(78, 240, 255, 0.3);
+  background: rgba(78, 240, 255, 0.05);
+}
+.file-link,
+.dialog-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 13px;
+  border-radius: 11px;
+  border: 1px solid rgba(78, 240, 255, 0.4);
+  background: rgba(78, 240, 255, 0.1);
+  color: var(--cyan);
+  font-size: 9.5px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.16s, box-shadow 0.16s;
+}
+.file-link:hover,
+.dialog-download:hover {
+  background: rgba(78, 240, 255, 0.18);
+  box-shadow: 0 0 18px rgba(78, 240, 255, 0.2);
+}
+.file-link span,
+.dialog-download span {
+  font-size: 13px;
+  line-height: 1;
+}
+.download-note {
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: var(--dim);
+  text-transform: uppercase;
+}
+.dialog-download {
+  justify-self: start;
+  margin: 2px 0;
+}
 .footer {
   display: flex;
   flex-wrap: wrap;
@@ -1280,6 +1331,13 @@ input[type="range"].range::-moz-range-thumb {
         </ol>
       </section>
 
+      <div class="download-row">
+        <button class="file-link" type="button" data-download-self>
+          <span aria-hidden="true">↓</span> Скачать одним файлом
+        </button>
+        <span class="download-note">HTML · офлайн · без установки</span>
+      </div>
+
       <footer class="footer">
         <span>NEON BREAKS <i>·</i> СИНТЕЗ БЕЗ СЭМПЛОВ</span>
         <span><i class="led"></i> РАБОТАЕТ ОФЛАЙН</span>
@@ -1290,9 +1348,12 @@ input[type="range"].range::-moz-range-thumb {
   <dialog id="installDialog" class="install-dialog" aria-labelledby="installTitle">
     <form method="dialog" class="dialog-card">
       <button class="dialog-close" type="submit" aria-label="Закрыть">×</button>
-      <p class="eyebrow"><i></i> НА ГЛАВНЫЙ ЭКРАН</p>
+      <p class="eyebrow"><i></i> ОДИН ФАЙЛ · БЕЗ ИНТЕРНЕТА</p>
       <h2 id="installTitle">NEON BREAKS<br><em>в кармане.</em></h2>
       <p class="dialog-lead">Этот файл работает без интернета сам по себе: сохрани его и открывай в браузере. Паттерны остаются на устройстве.</p>
+      <button class="dialog-download" type="button" data-download-self>
+        <span aria-hidden="true">↓</span> Скачать одним файлом
+      </button>
       <div class="install-steps">
         <section><strong>Как открыть</strong><span>Сохрани файл и открой его в Safari или Chrome — интернет не нужен.</span></section>
         <section><strong>Установка</strong><span>Кэш и установка на главный экран доступны в версии из папки dnb-machine.</span></section>
@@ -3541,6 +3602,35 @@ input[type="range"].range::-moz-range-thumb {
     }
   }
 
+  /* ---------- single-file download ---------- */
+
+  function downloadSelf() {
+    const clone = document.documentElement.cloneNode(true);
+    for (const node of clone.querySelectorAll("#laneList, #ruler, #presetList")) node.replaceChildren();
+    for (const node of clone.querySelectorAll("dialog[open]")) node.removeAttribute("open");
+    for (const node of clone.querySelectorAll(".transport")) node.classList.remove("is-compact");
+    for (const node of clone.querySelectorAll("#toast")) {
+      node.classList.remove("is-visible");
+      node.textContent = "";
+    }
+    for (const node of clone.querySelectorAll("#playBtn")) {
+      node.classList.remove("is-playing");
+      node.setAttribute("aria-pressed", "false");
+    }
+    const html = "<!doctype html>\n" + clone.outerHTML;
+    const blob = new Blob([html], { type: "text/html;charset=utf-8" });
+    const url = window.URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "neon-breaks.html";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    window.setTimeout(() => window.URL.revokeObjectURL(url), 4000);
+    showToast("Файл сохраняется на устройство");
+    buzz(14);
+  }
+
   /* ---------- install ---------- */
 
   function openInstallDialog() {
@@ -3673,6 +3763,9 @@ input[type="range"].range::-moz-range-thumb {
     $("#clearBtn").addEventListener("click", clearBank);
     el.wavBtn.addEventListener("click", handleWav);
     $("#installBtn").addEventListener("click", handleInstall);
+    document.querySelectorAll("[data-download-self]").forEach((button) => {
+      button.addEventListener("click", downloadSelf);
+    });
 
     const dialog = $("#installDialog");
     dialog.addEventListener("click", (event) => {

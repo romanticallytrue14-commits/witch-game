@@ -265,6 +265,8 @@ test("PWA shell is complete and fully local", () => {
   assert.equal(manifest.start_url, "./");
   assert.equal(manifest.orientation, "portrait");
   assert.ok(manifest.name.includes("NEON BREAKS"));
+  assert.ok(html.includes('href="neon-breaks.html" download="neon-breaks.html"'), "index.html offers the single-file download");
+  assert.ok(exists("neon-breaks.html"), "single-file edition should ship with the app");
   for (const icon of manifest.icons) {
     assert.ok(exists(icon.src), `${icon.src} should exist`);
     const bytes = fs.readFileSync(path.join(root, icon.src));
@@ -299,6 +301,8 @@ test("single-file build is up to date and fully standalone", () => {
   assert.ok(!/<link[^>]+href="(?!data:)/.test(committed), "no external link targets");
   assert.ok(!committed.includes("manifest.webmanifest"), "no manifest reference");
   assert.ok(!committed.includes('href="../"'), "no parent-folder link");
+  assert.ok(!committed.includes('href="neon-breaks.html"'), "no link to the multi-file edition");
+  assert.equal((committed.match(/data-download-self/g) || []).length, 3, "two self-download buttons plus the app binding");
   assert.ok(!committed.includes("serviceWorker"), "no service worker inside a single file");
   assert.ok(!committed.includes("icons/icon"), "icons are embedded");
   for (const file of ["engine.js", "wav.js", "audio.js", "app.js"]) {

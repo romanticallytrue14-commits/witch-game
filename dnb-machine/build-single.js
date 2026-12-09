@@ -61,12 +61,30 @@ function build() {
     );
   }
 
+  // Download links become "save this document" buttons inside the single file.
+  for (const className of ["file-link", "dialog-download"]) {
+    const pattern = new RegExp(
+      '<a class="' + className + '" href="neon-breaks\\.html" download="neon-breaks\\.html">([\\s\\S]*?)</a>'
+    );
+    html = html.replace(
+      pattern,
+      '<button class="' + className + '" type="button" data-download-self>$1</button>'
+    );
+  }
+  if (html.includes('href="neon-breaks.html"')) {
+    throw new Error("single-file build still links to the multi-file edition");
+  }
+
   // No separate service worker can ship inside one file.
   html = html.replace(
     /\n  <script>\s*if \("serviceWorker" in navigator[\s\S]*?<\/script>/,
     ""
   );
 
+  html = html.replace(
+    '<p class="eyebrow"><i></i> НА ГЛАВНЫЙ ЭКРАН</p>',
+    '<p class="eyebrow"><i></i> ОДИН ФАЙЛ · БЕЗ ИНТЕРНЕТА</p>'
+  );
   html = html.replace(
     '<p class="dialog-lead">Приложение работает без интернета, а паттерны сохраняются на устройстве.</p>',
     '<p class="dialog-lead">Этот файл работает без интернета сам по себе: сохрани его и открывай в браузере. Паттерны остаются на устройстве.</p>'

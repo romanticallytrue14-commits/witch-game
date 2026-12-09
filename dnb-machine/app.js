@@ -886,6 +886,35 @@
     }
   }
 
+  /* ---------- single-file download ---------- */
+
+  function downloadSelf() {
+    const clone = document.documentElement.cloneNode(true);
+    for (const node of clone.querySelectorAll("#laneList, #ruler, #presetList")) node.replaceChildren();
+    for (const node of clone.querySelectorAll("dialog[open]")) node.removeAttribute("open");
+    for (const node of clone.querySelectorAll(".transport")) node.classList.remove("is-compact");
+    for (const node of clone.querySelectorAll("#toast")) {
+      node.classList.remove("is-visible");
+      node.textContent = "";
+    }
+    for (const node of clone.querySelectorAll("#playBtn")) {
+      node.classList.remove("is-playing");
+      node.setAttribute("aria-pressed", "false");
+    }
+    const html = "<!doctype html>\n" + clone.outerHTML;
+    const blob = new Blob([html], { type: "text/html;charset=utf-8" });
+    const url = window.URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "neon-breaks.html";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    window.setTimeout(() => window.URL.revokeObjectURL(url), 4000);
+    showToast("Файл сохраняется на устройство");
+    buzz(14);
+  }
+
   /* ---------- install ---------- */
 
   function openInstallDialog() {
@@ -1018,6 +1047,9 @@
     $("#clearBtn").addEventListener("click", clearBank);
     el.wavBtn.addEventListener("click", handleWav);
     $("#installBtn").addEventListener("click", handleInstall);
+    document.querySelectorAll("[data-download-self]").forEach((button) => {
+      button.addEventListener("click", downloadSelf);
+    });
 
     const dialog = $("#installDialog");
     dialog.addEventListener("click", (event) => {
