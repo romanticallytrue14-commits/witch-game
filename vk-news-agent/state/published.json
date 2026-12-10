@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 36,
+  "total_posts": 37,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -682,8 +682,28 @@
       ],
       "category": "tip",
       "vk_post_id": 217,
+      "published_at": "2026-12-10T06:18:49.265340+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://76.ru/text/auto/2026/12/10/76823850/",
+      "normalized_url": "https://76.ru/text/auto/2026/12/10/76823850",
+      "guid": "76823850",
+      "title": "Почему россиянам доначисляют утильсбор и что с этим делать? Путин озвучил резкое решение",
+      "tokens": [
+        "россиян",
+        "доначис",
+        "утильсб",
+        "дела",
+        "путин",
+        "озвучил",
+        "резк",
+        "решен"
+      ],
+      "category": "local_76",
+      "vk_post_id": 218,
       "photo_attached": true,
-      "published_at": "2026-12-10T06:18:49.265340+00:00"
+      "published_at": "2026-12-10T20:52:47.356273+00:00"
     }
   ]
 }
