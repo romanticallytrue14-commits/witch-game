@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 34,
+  "total_posts": 35,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -638,8 +638,32 @@
       ],
       "category": "local_76",
       "vk_post_id": 215,
+      "published_at": "2026-12-09T18:57:40.810130+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://76.ru/text/business/2026/12/09/76817808/",
+      "normalized_url": "https://76.ru/text/business/2026/12/09/76817808",
+      "guid": "76817808",
+      "title": "На АЗС снова очереди и лимиты: откуда в России взялся зимний дефицит бензина и что будет с ценами в новом году",
+      "tokens": [
+        "азс",
+        "снов",
+        "очеред",
+        "лимит",
+        "откуд",
+        "росси",
+        "взялс",
+        "зимн",
+        "дефицит",
+        "бензи",
+        "цен",
+        "нов"
+      ],
+      "category": "local_76",
+      "vk_post_id": 216,
       "photo_attached": true,
-      "published_at": "2026-12-09T18:57:40.810130+00:00"
+      "published_at": "2026-12-10T00:56:03.934301+00:00"
     }
   ]
 }
