@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 35,
+  "total_posts": 36,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -662,8 +662,28 @@
       ],
       "category": "local_76",
       "vk_post_id": 216,
+      "published_at": "2026-12-10T00:56:03.934301+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbXQ4eXphRzRqbmdxX0p6Y1RDNzRfZUdPc0c2U1MwTHdHWjdiRkR2ZDFva3lHWmRKUXhPaHhlS0JtTHNwUjJqc2k4NmlNVWdLWm9FQW05S3FzQkhkOU5nTnMzM2FrVTFUc1c3bEpIVDV4a1E2ZEg0X1pRbmlWVGpDajZEWjFxelhjTEJxeVBEU3FMaEpjbEEwbU5ZRjFOWHVCWjVUSmhTNTNQRmdFdWFwOGFkbk9KZktEYkhVNFF5SVpnNGlLZUdNLQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbXQ4eXphRzRqbmdxX0p6Y1RDNzRfZUdPc0c2U1MwTHdHWjdiRkR2ZDFva3lHWmRKUXhPaHhlS0JtTHNwUjJqc2k4NmlNVWdLWm9FQW05S3FzQkhkOU5nTnMzM2FrVTFUc1c3bEpIVDV4a1E2ZEg0X1pRbmlWVGpDajZEWjFxelhjTEJxeVBEU3FMaEpjbEEwbU5ZRjFOWHVCWjVUSmhTNTNQRmdFdWFwOGFkbk9KZktEYkhVNFF5SVpnNGlLZUdNLQ",
+      "guid": "CBMiyAFBVV95cUxNbXQ4eXphRzRqbmdxX0p6Y1RDNzRfZUdPc0c2U1MwTHdHWjdiRkR2ZDFva3lHWmRKUXhPaHhlS0JtTHNwUjJqc2k4NmlNVWdLWm9FQW05S3FzQkhkOU5nTnMzM2FrVTFUc1c3bEpIVDV4a1E2ZEg0X1pRbmlWVGpDajZEWjFxelhjTEJxeVBEU3FMaEpjbEEwbU5ZRjFOWHVCWjVUSmhTNTNQRmdFdWFwOGFkbk9KZktEYkhVNFF5SVpnNGlLZUdNLQ",
+      "title": "Снег на крыше авто — риск для всех: советы автоэксперта по зимней очистке",
+      "tokens": [
+        "снег",
+        "крыш",
+        "авт",
+        "риск",
+        "совет",
+        "автоэкс",
+        "зимн",
+        "очистк"
+      ],
+      "category": "tip",
+      "vk_post_id": 217,
       "photo_attached": true,
-      "published_at": "2026-12-10T00:56:03.934301+00:00"
+      "published_at": "2026-12-10T06:18:49.265340+00:00"
     }
   ]
 }
