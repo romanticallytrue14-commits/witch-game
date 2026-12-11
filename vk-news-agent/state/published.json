@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 37,
+  "total_posts": 38,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -702,8 +702,28 @@
       ],
       "category": "local_76",
       "vk_post_id": 218,
+      "published_at": "2026-12-10T20:52:47.356273+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://motor.ru/news/putin-poobeshal-proverit-donachisleniya-utilsbora-za-avtomobili-vvezyonnye-iz-kazakhstana-10-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/putin-poobeshal-proverit-donachisleniya-utilsbora-za-avtomobili-vvezyonnye-iz-kazakhstana-10-12-2026.htm",
+      "guid": "https://motor.ru/news/putin-poobeshal-proverit-donachisleniya-utilsbora-za-avtomobili-vvezyonnye-iz-kazakhstana-10-12-2026.htm",
+      "title": "Путин пообещал проверить доначисления утильсбора за автомобили, ввезённые из Казахстана",
+      "tokens": [
+        "путин",
+        "пообеща",
+        "провери",
+        "доначис",
+        "утильсб",
+        "автомоб",
+        "ввезенн",
+        "казахст"
+      ],
+      "category": "news",
+      "vk_post_id": 219,
       "photo_attached": true,
-      "published_at": "2026-12-10T20:52:47.356273+00:00"
+      "published_at": "2026-12-11T03:25:14.367479+00:00"
     }
   ]
 }
