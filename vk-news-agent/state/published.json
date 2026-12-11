@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 38,
+  "total_posts": 39,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -722,8 +722,27 @@
       ],
       "category": "news",
       "vk_post_id": 219,
+      "published_at": "2026-12-11T03:25:14.367479+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTExZYmlLU0VQN1ptQXJ1aFNDUll3Z2k0RTIybGlRQzBTR1JsaWszYzRPMGZHTkxHYVZ3NC1sMU9zMk1KN1VCeWpSNE1ZdUhlckROZEs4WXNpREdBeDZ4Mmh0cEZ0SVM1LVF6eU1GUDl4aHcyTDdsM0Q5cUpVNFIya0x5Sm5ZbFpjck9kd3JuZl91WV8wckZxdGU2TjlhbGp1cDYtXzJRcXlaV1NfRW5sN3RLcw?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTExZYmlLU0VQN1ptQXJ1aFNDUll3Z2k0RTIybGlRQzBTR1JsaWszYzRPMGZHTkxHYVZ3NC1sMU9zMk1KN1VCeWpSNE1ZdUhlckROZEs4WXNpREdBeDZ4Mmh0cEZ0SVM1LVF6eU1GUDl4aHcyTDdsM0Q5cUpVNFIya0x5Sm5ZbFpjck9kd3JuZl91WV8wckZxdGU2TjlhbGp1cDYtXzJRcXlaV1NfRW5sN3RLcw",
+      "guid": "CBMiswFBVV95cUxOTExZYmlLU0VQN1ptQXJ1aFNDUll3Z2k0RTIybGlRQzBTR1JsaWszYzRPMGZHTkxHYVZ3NC1sMU9zMk1KN1VCeWpSNE1ZdUhlckROZEs4WXNpREdBeDZ4Mmh0cEZ0SVM1LVF6eU1GUDl4aHcyTDdsM0Q5cUpVNFIya0x5Sm5ZbFpjck9kd3JuZl91WV8wckZxdGU2TjlhbGp1cDYtXzJRcXlaV1NfRW5sN3RLcw",
+      "title": "Автоэксперт Тумкин: Выбор машины с пробегом зависит от приоритетов",
+      "tokens": [
+        "автоэкс",
+        "тумкин",
+        "выбор",
+        "маши",
+        "пробег",
+        "зависит",
+        "приорит"
+      ],
+      "category": "tip",
+      "vk_post_id": 220,
       "photo_attached": true,
-      "published_at": "2026-12-11T03:25:14.367479+00:00"
+      "published_at": "2026-12-11T08:06:16.061966+00:00"
     }
   ]
 }
