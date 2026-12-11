@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 39,
+  "total_posts": 40,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -741,8 +741,27 @@
       ],
       "category": "tip",
       "vk_post_id": 220,
+      "published_at": "2026-12-11T08:06:16.061966+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://76.ru/text/gorod/2026/12/11/76827805/",
+      "normalized_url": "https://76.ru/text/gorod/2026/12/11/76827805",
+      "guid": "76827805",
+      "title": "Власти Ярославской области объяснили, почему на АЗС возникают проблемы с бензином",
+      "tokens": [
+        "влас",
+        "ярослав",
+        "облас",
+        "азс",
+        "возника",
+        "проблем",
+        "бензин"
+      ],
+      "category": "local_76",
+      "vk_post_id": 221,
       "photo_attached": true,
-      "published_at": "2026-12-11T08:06:16.061966+00:00"
+      "published_at": "2026-12-11T21:56:51.672263+00:00"
     }
   ]
 }
