@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 42,
+  "total_posts": 43,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -798,8 +798,27 @@
       ],
       "category": "tip",
       "vk_post_id": 223,
+      "published_at": "2026-12-12T08:13:26.971124+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://76.ru/text/gorod/2026/12/12/76829130/",
+      "normalized_url": "https://76.ru/text/gorod/2026/12/12/76829130",
+      "guid": "76829130",
+      "title": "В Ярославской области временно отменят платную парковку: где и когда",
+      "tokens": [
+        "ярослав",
+        "облас",
+        "времен",
+        "отменят",
+        "платн",
+        "парковк",
+        "где"
+      ],
+      "category": "local_76",
+      "vk_post_id": 224,
       "photo_attached": true,
-      "published_at": "2026-12-12T08:13:26.971124+00:00"
+      "published_at": "2026-12-12T20:44:18.424759+00:00"
     }
   ]
 }
