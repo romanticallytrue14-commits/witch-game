@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 40,
+  "total_posts": 41,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -760,8 +760,27 @@
       ],
       "category": "local_76",
       "vk_post_id": 221,
+      "published_at": "2026-12-11T21:56:51.672263+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://76.ru/text/economics/2026/12/11/76822788/",
+      "normalized_url": "https://76.ru/text/economics/2026/12/11/76822788",
+      "guid": "76822788",
+      "title": "Ограничения и очереди на АЗС. Что будет с ценами на бензин в России до конца года",
+      "tokens": [
+        "огранич",
+        "очеред",
+        "азс",
+        "цен",
+        "бензин",
+        "росси",
+        "конц"
+      ],
+      "category": "local_76",
+      "vk_post_id": 222,
       "photo_attached": true,
-      "published_at": "2026-12-11T21:56:51.672263+00:00"
+      "published_at": "2026-12-12T03:21:45.789283+00:00"
     }
   ]
 }
