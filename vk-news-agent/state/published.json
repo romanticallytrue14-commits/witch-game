@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 41,
+  "total_posts": 42,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -779,8 +779,27 @@
       ],
       "category": "local_76",
       "vk_post_id": 222,
+      "published_at": "2026-12-12T03:21:45.789283+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTc3OGYyeTQ4N1MyYXp3ZndJWDAtQ1NCR1k5Yi1Ud29PX3BvVEdOSlZKaGJBVG4xX2I3d0VQYl9Qemh4bjdYT0dmXzlfUm0ySmNJSWNhckFxU2NKVDlTaF9ZRXhpVHdFSUxWUnRRVHRRd2F3cUo4Sm55UG9IaGxSODh2MlRQWHZaVXZVSmpRTG5RVVFjdXJYdmdNQ2RNOU84TnBkUkpxYjJQcnc4Q0xGczhVOW50Q3Zq0gFLQVVfeXFMTllqckhmcFZNcXdoMGwyREJzaUdtUk1BU2lKdU92OUl6UTI2a0c5ajNpSWVYcDlKaFFzUk03RTFWLUpFalEtNmNQSHhN?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTc3OGYyeTQ4N1MyYXp3ZndJWDAtQ1NCR1k5Yi1Ud29PX3BvVEdOSlZKaGJBVG4xX2I3d0VQYl9Qemh4bjdYT0dmXzlfUm0ySmNJSWNhckFxU2NKVDlTaF9ZRXhpVHdFSUxWUnRRVHRRd2F3cUo4Sm55UG9IaGxSODh2MlRQWHZaVXZVSmpRTG5RVVFjdXJYdmdNQ2RNOU84TnBkUkpxYjJQcnc4Q0xGczhVOW50Q3Zq0gFLQVVfeXFMTllqckhmcFZNcXdoMGwyREJzaUdtUk1BU2lKdU92OUl6UTI2a0c5ajNpSWVYcDlKaFFzUk03RTFWLUpFalEtNmNQSHhN",
+      "guid": "CBMiuAFBVV95cUxNcTc3OGYyeTQ4N1MyYXp3ZndJWDAtQ1NCR1k5Yi1Ud29PX3BvVEdOSlZKaGJBVG4xX2I3d0VQYl9Qemh4bjdYT0dmXzlfUm0ySmNJSWNhckFxU2NKVDlTaF9ZRXhpVHdFSUxWUnRRVHRRd2F3cUo4Sm55UG9IaGxSODh2MlRQWHZaVXZVSmpRTG5RVVFjdXJYdmdNQ2RNOU84TnBkUkpxYjJQcnc4Q0xGczhVOW50Q3Zq0gFLQVVfeXFMTllqckhmcFZNcXdoMGwyREJzaUdtUk1BU2lKdU92OUl6UTI2a0c5ajNpSWVYcDlKaFFzUk03RTFWLUpFalEtNmNQSHhN",
+      "title": "Сколько стоит подержанный автомобиль в России в ноябре 2026 года?",
+      "tokens": [
+        "скольк",
+        "стоит",
+        "подержа",
+        "автомоб",
+        "росси",
+        "ноябр",
+        "2026"
+      ],
+      "category": "tip",
+      "vk_post_id": 223,
       "photo_attached": true,
-      "published_at": "2026-12-12T03:21:45.789283+00:00"
+      "published_at": "2026-12-12T08:13:26.971124+00:00"
     }
   ]
 }
