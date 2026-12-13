@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 43,
+  "total_posts": 44,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -817,8 +817,28 @@
       ],
       "category": "local_76",
       "vk_post_id": 224,
+      "published_at": "2026-12-12T20:44:18.424759+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://76.ru/text/incidents/2026/12/12/76828733/",
+      "normalized_url": "https://76.ru/text/incidents/2026/12/12/76828733",
+      "guid": "76828733",
+      "title": "«Тут капец»: в Ярославле автомобиль вспыхнул после ДТП и стал причиной транспортного коллапса",
+      "tokens": [
+        "капец",
+        "ярослав",
+        "автомоб",
+        "вспыхну",
+        "дтп",
+        "причино",
+        "транспо",
+        "коллапс"
+      ],
+      "category": "local_76",
+      "vk_post_id": 225,
       "photo_attached": true,
-      "published_at": "2026-12-12T20:44:18.424759+00:00"
+      "published_at": "2026-12-13T02:00:35.234562+00:00"
     }
   ]
 }
