@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 44,
+  "total_posts": 45,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -837,8 +837,27 @@
       ],
       "category": "local_76",
       "vk_post_id": 225,
+      "published_at": "2026-12-13T02:00:35.234562+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOGVQTk52SWVIR1haVURiWFNnaDI4aGgzb0NYM21uRXVLeE9MdkVZVTZZZVJETmVNdW10cWNJUjVVWlBEQmJPWGl0THdta0VzSkJ6OE9pSlhfelFzcUxjZkpwQl9xRU8wdDVmeTMzd1lGSHNlNW1oSFdBSzR5SndraE5iN0RQNlMzWEdOSURjQjhuaGJpcG1CT2pHZWxBVEFVRDZ2ak5ZQm9rNnREVkp6QzF2dVVDWUNN?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOGVQTk52SWVIR1haVURiWFNnaDI4aGgzb0NYM21uRXVLeE9MdkVZVTZZZVJETmVNdW10cWNJUjVVWlBEQmJPWGl0THdta0VzSkJ6OE9pSlhfelFzcUxjZkpwQl9xRU8wdDVmeTMzd1lGSHNlNW1oSFdBSzR5SndraE5iN0RQNlMzWEdOSURjQjhuaGJpcG1CT2pHZWxBVEFVRDZ2ak5ZQm9rNnREVkp6QzF2dVVDWUNN",
+      "guid": "CBMiuAFBVV95cUxPOGVQTk52SWVIR1haVURiWFNnaDI4aGgzb0NYM21uRXVLeE9MdkVZVTZZZVJETmVNdW10cWNJUjVVWlBEQmJPWGl0THdta0VzSkJ6OE9pSlhfelFzcUxjZkpwQl9xRU8wdDVmeTMzd1lGSHNlNW1oSFdBSzR5SndraE5iN0RQNlMzWEdOSURjQjhuaGJpcG1CT2pHZWxBVEFVRDZ2ak5ZQm9rNnREVkp6QzF2dVVDWUNN",
+      "title": "В РФ Lada обошла все иностранные марки по продажам автомобилей с пробегом",
+      "tokens": [
+        "lada",
+        "обош",
+        "иностра",
+        "марк",
+        "продаж",
+        "автомоб",
+        "пробег"
+      ],
+      "category": "tip",
+      "vk_post_id": 226,
       "photo_attached": true,
-      "published_at": "2026-12-13T02:00:35.234562+00:00"
+      "published_at": "2026-12-13T06:25:19.297006+00:00"
     }
   ]
 }
