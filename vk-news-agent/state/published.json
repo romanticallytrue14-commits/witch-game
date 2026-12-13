@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 45,
+  "total_posts": 46,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -856,8 +856,28 @@
       ],
       "category": "tip",
       "vk_post_id": 226,
+      "published_at": "2026-12-13T06:25:19.297006+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://76.ru/text/incidents/2026/12/13/76830151/",
+      "normalized_url": "https://76.ru/text/incidents/2026/12/13/76830151",
+      "guid": "76830151",
+      "title": "Стала известна причина затора на трассе М-8 в Ярославской области",
+      "tokens": [
+        "ста",
+        "извест",
+        "причи",
+        "затор",
+        "трасс",
+        "м-8",
+        "ярослав",
+        "облас"
+      ],
+      "category": "local_76",
+      "vk_post_id": 227,
       "photo_attached": true,
-      "published_at": "2026-12-13T06:25:19.297006+00:00"
+      "published_at": "2026-12-13T19:56:08.354430+00:00"
     }
   ]
 }
