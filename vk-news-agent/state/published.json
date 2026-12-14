@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 46,
+  "total_posts": 47,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -876,8 +876,27 @@
       ],
       "category": "local_76",
       "vk_post_id": 227,
+      "published_at": "2026-12-13T19:56:08.354430+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TTGhFOFNoY3BYZHBmajhxMUtVZEhjUWxhcUZfSHZGUHhobVNPU3pBZXJTeGdtVUhnSTJjd1FrbFJFbG91bVhTaw?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TTGhFOFNoY3BYZHBmajhxMUtVZEhjUWxhcUZfSHZGUHhobVNPU3pBZXJTeGdtVUhnSTJjd1FrbFJFbG91bVhTaw",
+      "guid": "CBMiSEFVX3lxTE9TTGhFOFNoY3BYZHBmajhxMUtVZEhjUWxhcUZfSHZGUHhobVNPU3pBZXJTeGdtVUhnSTJjd1FrbFJFbG91bVhTaw",
+      "title": "Машины встали в 10-километровом заторе со стороны Ярославля к Переславлю-Залесскому",
+      "tokens": [
+        "маши",
+        "вста",
+        "10-кило",
+        "затор",
+        "сторо",
+        "ярослав",
+        "пересла"
+      ],
+      "category": "local_76",
+      "vk_post_id": 228,
       "photo_attached": true,
-      "published_at": "2026-12-13T19:56:08.354430+00:00"
+      "published_at": "2026-12-14T01:53:31.940067+00:00"
     }
   ]
 }
