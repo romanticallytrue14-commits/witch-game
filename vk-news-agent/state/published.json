@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 47,
+  "total_posts": 48,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -895,8 +895,31 @@
       ],
       "category": "local_76",
       "vk_post_id": 228,
+      "published_at": "2026-12-14T01:53:31.940067+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORGFmeGZHN3R3Tk5rdF9IX0hPd3l0VzNnaEhLYUFPSFVxeWhYckk4anh4U0ZPcDRRV2xFTHNnRER1QnFicXpaQjJRN3h6OTRkMnVnTExUZmNWcTAxWC1TQUk5Nm8xOGEyaU9pQzJnM2p2V0dPYVpHRWxmRmZJVHgxUmI0LUZBbFA2dTNaaHJxQ0lFbExERks0NHNnVHA1TnNBT2ZhbGlsQUcwUDBna1ZDT3Zzc0pTeHVCTklWMmlNalVpRFVKd0RhNTlxNEplNmpPeHc?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORGFmeGZHN3R3Tk5rdF9IX0hPd3l0VzNnaEhLYUFPSFVxeWhYckk4anh4U0ZPcDRRV2xFTHNnRER1QnFicXpaQjJRN3h6OTRkMnVnTExUZmNWcTAxWC1TQUk5Nm8xOGEyaU9pQzJnM2p2V0dPYVpHRWxmRmZJVHgxUmI0LUZBbFA2dTNaaHJxQ0lFbExERks0NHNnVHA1TnNBT2ZhbGlsQUcwUDBna1ZDT3Zzc0pTeHVCTklWMmlNalVpRFVKd0RhNTlxNEplNmpPeHc",
+      "guid": "CBMi0gFBVV95cUxORGFmeGZHN3R3Tk5rdF9IX0hPd3l0VzNnaEhLYUFPSFVxeWhYckk4anh4U0ZPcDRRV2xFTHNnRER1QnFicXpaQjJRN3h6OTRkMnVnTExUZmNWcTAxWC1TQUk5Nm8xOGEyaU9pQzJnM2p2V0dPYVpHRWxmRmZJVHgxUmI0LUZBbFA2dTNaaHJxQ0lFbExERks0NHNnVHA1TnNBT2ZhbGlsQUcwUDBna1ZDT3Zzc0pTeHVCTklWMmlNalVpRFVKd0RhNTlxNEplNmpPeHc",
+      "title": "ТОП-5 авто с пробегом, которые лучше машин из салона и всего за 2,5 млн рублей: рейтинг для россиян",
+      "tokens": [
+        "топ-5",
+        "авт",
+        "пробег",
+        "котор",
+        "лучш",
+        "машин",
+        "сало",
+        "млн",
+        "рубл",
+        "рейтинг",
+        "россиян"
+      ],
+      "category": "tip",
+      "vk_post_id": 229,
       "photo_attached": true,
-      "published_at": "2026-12-14T01:53:31.940067+00:00"
+      "published_at": "2026-12-14T06:25:17.290989+00:00"
     }
   ]
 }
