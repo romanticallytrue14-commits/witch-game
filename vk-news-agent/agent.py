@@ -8,6 +8,7 @@ import json
 import logging
 import os
 import sys
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -27,6 +28,7 @@ from ai_writer import (  # noqa: E402
     select_best_candidate_with_ai,
     write_evergreen_tip_post,
     write_news_post,
+    finalize_vk_post,
 )
 from dedup_store import DedupStore, make_post_guid  # noqa: E402
 from news_fetcher import (  # noqa: E402
@@ -47,6 +49,29 @@ from vk_publisher import (  # noqa: E402
 )
 
 logger = logging.getLogger("vk_news_agent")
+
+
+def is_unresolved_google_news(candidate: NewsCandidate) -> bool:
+    """Обёртка Google News без перехода к публикации не подтверждает факты."""
+    host = (urllib.parse.urlsplit(candidate.url).hostname or "").lower()
+    return host == "news.google.com"
+
+
+def sourced_news_post(candidate: NewsCandidate, config: dict[str, Any]) -> str:
+    """Короткая дословная цитата с ссылкой, без добавления фактов нейросетью."""
+    import re
+    body = " ".join(candidate.full_text.split())
+    if len(body) < 120 or is_unresolved_google_news(candidate):
+        raise ValueError("Недостаточно текста исходной статьи")
+    excerpt = body[:420]
+    # Не обрываем предложение посреди числа или утверждения.
+    endings = list(re.finditer(r"[.!?](?=\s|$)", excerpt))
+    if endings:
+        excerpt = excerpt[:endings[-1].end()]
+    else:
+        raise ValueError("Не найдено полное предложение в источнике")
+    text = f"{candidate.title}\n\nПо данным {candidate.source_name}: «{excerpt}»\n\nИсточник: {candidate.url}"
+    return finalize_vk_post(text, config, category="news")
 
 
 def load_config(config_path: Path) -> dict[str, Any]:
@@ -292,8 +317,6 @@ def run_agent(
 
     now = datetime.now(timezone.utc)
     max_posts = max_posts_override or int(posting_cfg.get("max_posts_per_run", 1))
-    tip_every_n = int(posting_cfg.get("tip_every_n_posts", 3))
-
     candidates = collect_fresh_candidates(config, dedup, now=now)
     published_count = 0
     summary_sections: list[str] = [
@@ -305,46 +328,14 @@ def run_agent(
 
     used_in_this_run: set[str] = set()
 
-    for slot_idx in range(max_posts):
-        target_slot = choose_slot_mode(mode, dedup.total_posts + slot_idx, tip_every_n)
+    slot_idx = 0
+    while slot_idx < max_posts:
         available = [c for c in candidates if c.url not in used_in_this_run]
-
-        chosen_candidate: NewsCandidate | None = None
-        evergreen_topic: dict[str, Any] | None = None
-
-        if target_slot == "tip":
-            tip_articles = [c for c in available if c.category == "tip"]
-            if tip_articles:
-                chosen_candidate = select_best_candidate_with_ai(
-                    ai_client, tip_articles, config, preferred_mode="tip"
-                )
-            else:
-                evergreen_topic = dedup.pick_evergreen_topic(
-                    config.get("evergreen_topics", []),
-                    now=now,
-                )
-                if evergreen_topic is None and mode == "auto" and available:
-                    chosen_candidate = select_best_candidate_with_ai(
-                        ai_client, available, config, preferred_mode="news"
-                    )
-        else:
-            # Приоритет свежим автоновостям и новостям Ярославля (76 регион)
-            news_pool = [c for c in available if c.category in {"local_76", "news"}] or available
-            if news_pool:
-                chosen_candidate = select_best_candidate_with_ai(
-                    ai_client, news_pool, config, preferred_mode="news"
-                )
-            elif mode == "auto":
-                logger.info("Свежих новостей нет — переключаемся на полезный авторазбор для водителей")
-                evergreen_topic = dedup.pick_evergreen_topic(
-                    config.get("evergreen_topics", []),
-                    now=now,
-                )
-
-        if chosen_candidate is None and evergreen_topic is None:
-            logger.info("Для слота #%d нет новых материалов — завершаем работу.", slot_idx + 1)
-            summary_sections.append("\n> ℹ️ Новых уникальных инфоповодов для этого слота пока нет.")
+        if not available:
+            logger.info("Нет подходящих материалов для публикации.")
+            summary_sections.append("\n> ℹ️ Нет подходящих материалов с доступным источником.")
             break
+        chosen_candidate = select_best_candidate_with_ai(ai_client, available, config, preferred_mode="news")
 
         prepared_img = None
         post_title = ""
@@ -354,42 +345,21 @@ def run_agent(
         post_guid = ""
         evergreen_id: str | None = None
 
-        if chosen_candidate is not None:
-            used_in_this_run.add(chosen_candidate.url)
-            chosen_candidate = enrich_candidate_from_webpage(chosen_candidate)
-            post_title = chosen_candidate.title
-            post_source = chosen_candidate.source_name
-            post_url_ref = chosen_candidate.url
-            post_category = chosen_candidate.category
-            post_guid = make_post_guid(chosen_candidate.url or chosen_candidate.title)
-
-            logger.info(
-                "Готовим пост по материалу [%s | %.1f баллов]: %s (%s)",
-                chosen_candidate.category,
-                chosen_candidate.score,
-                chosen_candidate.title,
-                chosen_candidate.source_name,
-            )
-            try:
-                post_text = write_news_post(ai_client, chosen_candidate, config, now=now)
-            except AIProviderError as exc:
-                logger.warning("Основной ИИ-сервис вернул ошибку (%s) — переключаемся на встроенный редактор.", exc)
-                post_text = write_news_post(TemplateFallbackClient(), chosen_candidate, config, now=now)
-        else:
-            assert evergreen_topic is not None
-            evergreen_id = str(evergreen_topic.get("id", "tip"))
-            post_title = str(evergreen_topic.get("title", "Авторазбор"))
-            post_source = f"Авторская рубрика «{group_title}»"
-            post_url_ref = f"evergreen://{evergreen_id}/{now.strftime('%Y-%m-%d')}"
-            post_category = "tip"
-            post_guid = make_post_guid(post_url_ref)
-
-            logger.info("Готовим авторский автосовет [%s]: %s", evergreen_id, post_title)
-            try:
-                post_text = write_evergreen_tip_post(ai_client, evergreen_topic, config, now=now)
-            except AIProviderError as exc:
-                logger.warning("Основной ИИ-сервис вернул ошибку (%s) — переключаемся на встроенный редактор.", exc)
-                post_text = write_evergreen_tip_post(TemplateFallbackClient(), evergreen_topic, config, now=now)
+        used_in_this_run.add(chosen_candidate.url)
+        chosen_candidate = enrich_candidate_from_webpage(chosen_candidate)
+        if is_unresolved_google_news(chosen_candidate):
+            logger.warning("Источник Google News не раскрыт; пропускаем: %s", chosen_candidate.title)
+            continue
+        post_title = chosen_candidate.title
+        post_source = chosen_candidate.source_name
+        post_url_ref = chosen_candidate.url
+        post_category = chosen_candidate.category
+        post_guid = make_post_guid(chosen_candidate.url or chosen_candidate.title)
+        try:
+            post_text = sourced_news_post(chosen_candidate, config)
+        except ValueError as exc:
+            logger.warning("Материал пропущен: %s", exc)
+            continue
 
         # Подготовка иллюстрации: по умолчанию 100% своя ИИ-генерация (ai_only) без скачивания чужих фото СМИ
         image_mode = str(posting_cfg.get("image_mode", "ai_only")).strip().lower()
@@ -437,6 +407,7 @@ def run_agent(
 
         if dry_run:
             published_count += 1
+            slot_idx += 1
             img_status = (
                 f"✅ Проверено (`{prepared_img.width}x{prepared_img.height}`, {len(prepared_img.data) // 1024} КБ)"
                 if prepared_img
@@ -497,11 +468,12 @@ def run_agent(
         )
         dedup.save()
         published_count += 1
+        slot_idx += 1
 
         photo_badge = (
             "✅ Фото прикреплено"
             if result.get("photo_attached")
-            else "⚪ Только текст (для загрузки фото в ВК добавьте секрет `VK_USER_TOKEN`)"
+            else "⚪ Только текст"
         )
         summary_sections.append(
             f"### ✅ Опубликован пост #{published_count}\n"

@@ -526,7 +526,7 @@ def deduplicate_batch_clusters(candidates: list[NewsCandidate]) -> list[NewsCand
 def enrich_candidate_from_webpage(item: NewsCandidate, timeout: int = 12) -> NewsCandidate:
     """Догружает og:image и абзацы статьи со страницы источника, если в RSS мало деталей."""
     needs_image = len(item.image_urls) == 0
-    needs_text = len(item.best_text) < 350
+    needs_text = len(item.full_text) < 350
     if not needs_image and not needs_text:
         return item
 

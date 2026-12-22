@@ -80,7 +80,13 @@ jobs:
             sudo apt-get update && sudo apt-get install -y --no-install-recommends imagemagick
           fi
 
+      - name: Утренняя сводка дорог и погоды Ярославля
+        id: morning_report
+        if: github.event_name == 'schedule' && github.event.schedule == '15 5 * * *'
+        run: python3 vk-news-agent/morning_report.py
+
       - name: Запуск новостного ИИ-агента «Греем Мотор»
+        if: success() || (failure() && steps.morning_report.outcome == 'failure')
         id: run_agent
         run: |
           DRY_RUN="${{ inputs.dry_run }}"
@@ -108,7 +114,7 @@ jobs:
           python3 vk-news-agent/agent.py "${EXTRA_ARGS[@]}"
 
       - name: Сохранение истории опубликованных новостей (защита от повторов)
-        if: success() && inputs.dry_run != true && github.event.inputs.dry_run != 'true'
+        if: always() && inputs.dry_run != true && github.event.inputs.dry_run != 'true'
         continue-on-error: true
         run: |
           if git diff --quiet vk-news-agent/state/published.json vk-news-agent/state/branding_state.json; then
