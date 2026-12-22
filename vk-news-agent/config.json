@@ -29,20 +29,17 @@
     "include_external_url_in_text": false,
     "include_group_signature": true,
     "fallback_link_attachment_if_no_photo": false,
-    "require_photo": true,
-    "auto_backfill_missing_photos": true,
+    "require_photo": false,
+    "auto_backfill_missing_photos": false,
     "max_backfill_per_run": 2,
-    "image_mode": "ai_only",
-    "use_branded_card_if_no_source_photo": true,
+    "image_mode": "none",
+    "use_branded_card_if_no_source_photo": false,
     "mention_source_name": true,
     "wall_dedup_check_count": 30,
     "title_similarity_threshold": 0.52,
     "base_hashtags": [
       "#грееммотор",
-      "#грееммотор76",
-      "#greem_motor",
-      "#автоярославль",
-      "#авто76"
+      "#greem_motor"
     ],
     "category_hashtags": {
       "news": [
@@ -349,8 +346,8 @@
     {
       "id": "oil-motohours",
       "season": "all",
-      "title": "Почему менять масло в двигателе нужно по моточасам, а не раз в 15 000 км",
-      "angle": "Разбор городских пробок в Ярославле, средней скорости по БК и формулы 250–300 моточасов для атмосферных и турбомоторов."
+      "title": "Как условия эксплуатации влияют на интервал замены масла",
+      "angle": "Объясните влияние пробок и коротких поездок; ориентируйтесь на руководство производителя и условия эксплуатации, не называя универсального интервала в моточасах."
     },
     {
       "id": "winter-battery-76",

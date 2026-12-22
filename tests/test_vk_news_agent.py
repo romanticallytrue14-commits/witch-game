@@ -57,6 +57,19 @@ def make_minimal_png(width: int = 800, height: int = 500) -> bytes:
     return header + (b"\x42" * 14_000)
 
 
+class SourceSafetyTests(unittest.TestCase):
+    def test_unresolved_google_news_wrapper_is_detected(self) -> None:
+        candidate = news_fetcher.NewsCandidate(
+            title="Сколько стоит подержанный автомобиль?", url="https://news.google.com/rss/articles/abc",
+            source_name="Amic.ru", category="tip", summary="",
+        )
+        self.assertTrue(agent.is_unresolved_google_news(candidate))
+        candidate.url = "https://www.amic.ru/news/article"
+        self.assertFalse(agent.is_unresolved_google_news(candidate))
+        candidate.url = "https://news.google.com.example.org/article"
+        self.assertFalse(agent.is_unresolved_google_news(candidate))
+
+
 class DedupAndEncodingTests(unittest.TestCase):
     def setUp(self) -> None:
         self.config = agent.load_config(AGENT_DIR / "config.json")
@@ -203,7 +216,7 @@ class AIWriterAndFormattingTests(unittest.TestCase):
         self.assertIn("#greem_motor", final_text)
         self.assertIn("#автоновости@greem_motor", final_text)
         self.assertNotIn("autoyar076", final_text)
-        self.assertIn("#автоярославль", final_text)
+        self.assertNotIn("#автоярославль", final_text)
 
         # Проверка снятия КАПСЛОКА в заголовке и удаления лишних подзаголовков
         caps_post = ai_writer.clean_markdown_for_vk(
@@ -219,16 +232,12 @@ class AIWriterAndFormattingTests(unittest.TestCase):
         # Проверка перевода лабораторного жаргона в человеческий язык
         jargon_src = "Проверили АИ-95-К5 в МИЦ ГСМ: 169 мг/кг серы, класс К2 и сбой ВНС."
         humanized = ai_writer.humanize_technical_jargon(jargon_src, aggressive_source_mode=True)
-        self.assertIn("АИ-95", humanized)
-        self.assertNotIn("АИ-95-К5", humanized)
-        self.assertNotIn("мг/кг", humanized)
-        self.assertNotIn("МИЦ ГСМ", humanized)
-        self.assertNotIn("К2", humanized)
-        self.assertNotIn("ВНС", humanized)
+        self.assertEqual(humanized, jargon_src)
+        self.assertEqual(ai_writer.humanize_technical_jargon(jargon_src), jargon_src)
 
     def test_yaroslavl_image_prompt_detection(self) -> None:
         tpl = ai_writer.TemplateFallbackClient()
-        # 1. Ярославская новость -> в промпте картинки обязательно Ярославль, Волга и купола
+        # 1. Даже для местной новости иллюстрация без географической привязки
         yar_post = (
             "🚗 В Ярославле на Московском проспекте обновили разметку\n\n"
             "Движение стало удобнее.\n\n"
@@ -242,8 +251,18 @@ class AIWriterAndFormattingTests(unittest.TestCase):
             post_text=yar_post,
             category="local_76",
         )
-        self.assertIn("Ярославл", yar_prompt)
-        self.assertIn("Волг", yar_prompt)
+        self.assertNotIn("Ярославл", yar_prompt)
+        self.assertNotIn("Волг", yar_prompt)
+
+        class LocationIgnoringClient:
+            def generate(self, *args, **kwargs):
+                return "Нарисуй автомобиль на набережной Волги и храм Ярославля."
+
+        generated = ai_writer.build_ai_image_prompt(
+            LocationIgnoringClient(), title="Ремонт в Ярославле", post_text=yar_post, category="local_76"
+        )
+        self.assertNotIn("Ярославл", generated)
+        self.assertNotIn("Волг", generated)
 
         # 2. Общероссийская новость (даже с #автоярославль в подвале и вопросом в конце) -> НЕ считается городской новостью Ярославля
         fed_post = (
@@ -622,6 +641,10 @@ class VKPublisherAndEndToEndTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmpdir:
             state_path = Path(tmpdir) / "published.json"
             summary_path = Path(tmpdir) / "summary.md"
+            strict_config = agent.load_config(AGENT_DIR / "config.json")
+            strict_config["posting"].update(require_photo=True, auto_backfill_missing_photos=True)
+            strict_path = Path(tmpdir) / "config.json"
+            strict_path.write_text(json.dumps(strict_config), encoding="utf-8")
             state_path.write_text(
                 json.dumps(
                     {
@@ -674,7 +697,7 @@ class VKPublisherAndEndToEndTests(unittest.TestCase):
                 "urllib.request.urlopen", side_effect=fake_flood_run
             ):
                 rc = agent.run_agent(
-                    config_path=AGENT_DIR / "config.json",
+                    config_path=strict_path,
                     state_path=state_path,
                     dry_run=False,
                     max_posts_override=1,
@@ -719,7 +742,7 @@ class VKPublisherAndEndToEndTests(unittest.TestCase):
                 "urllib.request.urlopen", side_effect=fake_recovered_run
             ):
                 rc2 = agent.run_agent(
-                    config_path=AGENT_DIR / "config.json",
+                    config_path=strict_path,
                     state_path=state_path,
                     dry_run=False,
                     mode="news",
@@ -982,6 +1005,82 @@ class VKPublisherAndEndToEndTests(unittest.TestCase):
             ),
             "photo-85500918_457239099",
         )
+
+
+
+class MorningReportTests(unittest.TestCase):
+    def setUp(self) -> None:
+        import morning_report
+        self.module = morning_report
+        self.now = datetime(2026, 12, 16, 5, 15, tzinfo=timezone.utc)
+        self.forecast = {"timezone": "Europe/Moscow", "daily": {
+            "time": ["2026-12-16"], "temperature_2m_min": [-6], "temperature_2m_max": [-1],
+            "precipitation_probability_max": [70], "weather_code": [73]}}
+
+    def test_weather_forecast_valid_and_mismatch(self) -> None:
+        def response(data):
+            return (json.dumps(data).encode(), "application/json", "https://example.org")
+        with patch.object(self.module, "fetch_url_bytes", return_value=response(self.forecast)):
+            text = self.module.fetch_weather(self.now)
+        self.assertIn("от -6 до -1 °C", text)
+        self.assertIn("снег", text)
+        self.assertIn("вероятность осадков за сутки: 70%", text)
+        self.forecast['daily']['time'] = ['2026-12-15']
+        with patch.object(self.module, "fetch_url_bytes", return_value=response(self.forecast)):
+            self.assertIn("не удалось", self.module.fetch_weather(self.now))
+        with patch.object(self.module, "fetch_url_bytes", side_effect=OSError("offline")):
+            self.assertIn("не удалось", self.module.fetch_weather(self.now))
+
+    def test_road_filter_requires_recent_dated_city_and_source(self) -> None:
+        def candidate(title, hours, url="https://76.ru/text/gorod/123/"):
+            from datetime import timedelta
+            return news_fetcher.NewsCandidate(title=title, url=url, source_name="76.ru", category="local_76",
+                   summary="", published_at=self.now - timedelta(hours=hours))
+        candidates = [candidate("В Ярославле перекрыли улицу", 1),
+                      candidate("В Ярославской области перекрыли трассу", 1),
+                      candidate("В Ярославле перекрыли дорогу", 25),
+                      candidate("В Ярославле перекрыли дорогу", -1),
+                      candidate("В Ярославле перекрыли дорогу", 1, "https://example.org/a"),
+                      candidate("В Ярославле открылся магазин", 1)]
+        with patch.object(self.module, "fetch_url_bytes", return_value=(b"<rss />", "text/xml", "")), \
+             patch.object(self.module, "parse_feed_xml", return_value=candidates):
+            reports = self.module.fetch_road_reports(self.now)
+        self.assertEqual(len(reports), 1)
+        text = self.module.render_report(self.now, "тест погоды", reports)
+        self.assertIn("ситуация могла измениться", text)
+        self.assertIn("76.ru", text)
+        self.assertIn("не означает", self.module.render_report(self.now, "нет прогноза", []))
+
+    def test_run_text_only_deduplicates_and_dry_run(self) -> None:
+        from unittest.mock import MagicMock
+        publisher = MagicMock()
+        publisher.publish_post.return_value = {"post_id": 123, "post_url": "https://vk.ru/wall-1_123"}
+        with tempfile.TemporaryDirectory() as temp, patch.dict(os.environ, {"VK_TOKEN": "test"}), \
+                patch.object(self.module, "VKPublisher", return_value=publisher), \
+                patch.object(self.module, "fetch_weather", return_value="погода"), \
+                patch.object(self.module, "fetch_road_reports", return_value=[]):
+            state = Path(temp) / "state.json"
+            kwargs = dict(state_path=state, config_path=AGENT_DIR / "config.json")
+            self.assertEqual(self.module.run(**kwargs, dry_run=True), 0)
+            self.assertFalse(state.exists())
+            self.module.run(**kwargs)
+            self.module.run(**kwargs)
+            self.assertEqual(publisher.publish_post.call_count, 1)
+            self.assertFalse(publisher.publish_post.call_args.kwargs["require_photo"])
+            self.assertFalse(json.loads(state.read_text())["items"][-1]["photo_attached"])
+
+    def test_news_quotes_source_without_ai(self) -> None:
+        config = agent.load_config(AGENT_DIR / "config.json")
+        text = "По данным производителя, модель появится в продаже в следующем году. " * 3
+        cand = news_fetcher.NewsCandidate(title="Новая модель", url="https://example.org/story",
+                    source_name="Издание", category="news", summary="", full_text=text)
+        post = agent.sourced_news_post(cand, config)
+        self.assertIn("По данным производителя", post)
+        self.assertIn("https://example.org/story", post)
+        self.assertNotIn("Ярослав", post)
+        cand.full_text = ""
+        with self.assertRaises(ValueError):
+            agent.sourced_news_post(cand, config)
 
 
 if __name__ == "__main__":
