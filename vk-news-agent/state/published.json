@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 48,
+  "total_posts": 49,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -918,8 +918,26 @@
       ],
       "category": "tip",
       "vk_post_id": 229,
-      "photo_attached": true,
-      "published_at": "2026-12-14T06:25:17.290989+00:00"
+      "published_at": "2026-12-14T06:25:17.290989+00:00",
+      "photo_attached": true
+    },
+    {
+      "url": "https://motor.ru/news/avtoekspert-rasskazal-kakie-mashiny-menshe-vsego-teryayut-v-cene-pri-pereprodazhe-22-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/avtoekspert-rasskazal-kakie-mashiny-menshe-vsego-teryayut-v-cene-pri-pereprodazhe-22-12-2026.htm",
+      "guid": "https://motor.ru/news/avtoekspert-rasskazal-kakie-mashiny-menshe-vsego-teryayut-v-cene-pri-pereprodazhe-22-12-2026.htm",
+      "title": "Автоэксперт рассказал, какие машины меньше всего теряют в цене при перепродаже",
+      "tokens": [
+        "автоэкс",
+        "маши",
+        "меньш",
+        "теряют",
+        "цен",
+        "перепро"
+      ],
+      "category": "news",
+      "vk_post_id": 232,
+      "photo_attached": false,
+      "published_at": "2026-12-22T17:33:01.322937+00:00"
     }
   ]
 }
