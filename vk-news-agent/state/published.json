@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 49,
+  "total_posts": 50,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -936,8 +936,29 @@
       ],
       "category": "news",
       "vk_post_id": 232,
+      "published_at": "2026-12-22T17:33:01.322937+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://motor.ru/news/rossiyane-prodolzhayut-zakazyvat-toyota-rav4-vopreki-vysokim-stavkam-utilsbora-22-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/rossiyane-prodolzhayut-zakazyvat-toyota-rav4-vopreki-vysokim-stavkam-utilsbora-22-12-2026.htm",
+      "guid": "https://motor.ru/news/rossiyane-prodolzhayut-zakazyvat-toyota-rav4-vopreki-vysokim-stavkam-utilsbora-22-12-2026.htm",
+      "title": "Россияне продолжают заказывать Toyota RAV4 вопреки высоким ставкам утильсбора",
+      "tokens": [
+        "россиян",
+        "продолж",
+        "заказыв",
+        "toyota",
+        "rav4",
+        "вопрек",
+        "высоким",
+        "ставк",
+        "утильсб"
+      ],
+      "category": "news",
+      "vk_post_id": 233,
       "photo_attached": false,
-      "published_at": "2026-12-22T17:33:01.322937+00:00"
+      "published_at": "2026-12-22T21:25:47.440212+00:00"
     }
   ]
 }
