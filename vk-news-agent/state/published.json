@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 53,
+  "total_posts": 54,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1015,8 +1015,29 @@
       ],
       "category": "local_76",
       "vk_post_id": 236,
+      "published_at": "2026-12-23T17:14:38.435533+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://5koleso.ru/novosti-kompaniy/rost-czen-i-padenie-sprosa-chto-zhdet-rynok-avto-s-probegom-v-2027-godu/",
+      "normalized_url": "https://5koleso.ru/novosti-kompaniy/rost-czen-i-padenie-sprosa-chto-zhdet-rynok-avto-s-probegom-v-2027-godu",
+      "guid": "https://5koleso.ru/?p=360543",
+      "title": "Рост цен и падение спроса: что ждет рынок авто с пробегом в 2027 году",
+      "tokens": [
+        "рост",
+        "цен",
+        "паден",
+        "спрос",
+        "ждет",
+        "рынок",
+        "авт",
+        "пробег",
+        "2027"
+      ],
+      "category": "tip",
+      "vk_post_id": 237,
       "photo_attached": false,
-      "published_at": "2026-12-23T17:14:38.435533+00:00"
+      "published_at": "2026-12-23T21:17:53.771505+00:00"
     }
   ]
 }
