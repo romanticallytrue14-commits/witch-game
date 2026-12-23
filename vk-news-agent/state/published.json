@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 52,
+  "total_posts": 53,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -995,8 +995,28 @@
       ],
       "category": "news",
       "vk_post_id": 235,
+      "published_at": "2026-12-23T12:15:02.440235+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://76.ru/text/transport/2026/12/23/76852974/",
+      "normalized_url": "https://76.ru/text/transport/2026/12/23/76852974",
+      "guid": "76852974",
+      "title": "В Ярославской области открыли для водителей расширенный участок трассы М-8",
+      "tokens": [
+        "ярослав",
+        "облас",
+        "откры",
+        "водител",
+        "расшире",
+        "участок",
+        "трасс",
+        "м-8"
+      ],
+      "category": "local_76",
+      "vk_post_id": 236,
       "photo_attached": false,
-      "published_at": "2026-12-23T12:15:02.440235+00:00"
+      "published_at": "2026-12-23T17:14:38.435533+00:00"
     }
   ]
 }
