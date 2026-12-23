@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 50,
+  "total_posts": 52,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -957,8 +957,46 @@
       ],
       "category": "news",
       "vk_post_id": 233,
+      "published_at": "2026-12-22T21:25:47.440212+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "morning-report://yaroslavl/2026-12-23",
+      "normalized_url": "morning-report://yaroslavl/2026-12-23",
+      "guid": "greem-motor-8d9dc378097a736f381fdf11",
+      "title": "Дороги и погода в Ярославле 2026-12-23",
+      "tokens": [
+        "дорог",
+        "погод",
+        "ярослав",
+        "2026-12",
+        "23"
+      ],
+      "category": "morning",
+      "vk_post_id": 234,
+      "published_at": "2026-12-23T12:14:44.764333+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://motor.ru/news/yurist-raskryl-kak-obzhalovat-shtraf-s-kamery-gibdd-esli-nomera-ne-vidno-na-foto-23-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/yurist-raskryl-kak-obzhalovat-shtraf-s-kamery-gibdd-esli-nomera-ne-vidno-na-foto-23-12-2026.htm",
+      "guid": "https://motor.ru/news/yurist-raskryl-kak-obzhalovat-shtraf-s-kamery-gibdd-esli-nomera-ne-vidno-na-foto-23-12-2026.htm",
+      "title": "Юрист раскрыл, как обжаловать штраф с камеры ГИБДД, если номера не видно на фото",
+      "tokens": [
+        "юрист",
+        "раскрыл",
+        "обжалов",
+        "штраф",
+        "камер",
+        "гибдд",
+        "номер",
+        "вид",
+        "фот"
+      ],
+      "category": "news",
+      "vk_post_id": 235,
       "photo_attached": false,
-      "published_at": "2026-12-22T21:25:47.440212+00:00"
+      "published_at": "2026-12-23T12:15:02.440235+00:00"
     }
   ]
 }
