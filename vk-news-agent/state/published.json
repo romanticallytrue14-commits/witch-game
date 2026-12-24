@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 57,
+  "total_posts": 58,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1088,8 +1088,28 @@
       ],
       "category": "local_76",
       "vk_post_id": 240,
+      "published_at": "2026-12-24T17:14:26.950989+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://76.ru/text/criminal/2026/12/24/76854882/",
+      "normalized_url": "https://76.ru/text/criminal/2026/12/24/76854882",
+      "guid": "76854882",
+      "title": "Провоцировал ДТП ради денег. В Ярославле раскрыли схему с автоподставами",
+      "tokens": [
+        "провоци",
+        "дтп",
+        "рад",
+        "денег",
+        "ярослав",
+        "раскры",
+        "схем",
+        "автопод"
+      ],
+      "category": "local_76",
+      "vk_post_id": 241,
       "photo_attached": false,
-      "published_at": "2026-12-24T17:14:26.950989+00:00"
+      "published_at": "2026-12-24T21:16:17.543252+00:00"
     }
   ]
 }
