@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 56,
+  "total_posts": 57,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1072,8 +1072,24 @@
       ],
       "category": "tip",
       "vk_post_id": 239,
+      "published_at": "2026-12-24T12:23:02.380328+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://76.ru/text/transport/2026/12/24/76853440/",
+      "normalized_url": "https://76.ru/text/transport/2026/12/24/76853440",
+      "guid": "76853440",
+      "title": "Станут ли ярославские парковки бесплатными в Новый год",
+      "tokens": [
+        "станут",
+        "ярослав",
+        "парковк",
+        "бесплат"
+      ],
+      "category": "local_76",
+      "vk_post_id": 240,
       "photo_attached": false,
-      "published_at": "2026-12-24T12:23:02.380328+00:00"
+      "published_at": "2026-12-24T17:14:26.950989+00:00"
     }
   ]
 }
