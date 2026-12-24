@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 54,
+  "total_posts": 56,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1036,8 +1036,44 @@
       ],
       "category": "tip",
       "vk_post_id": 237,
+      "published_at": "2026-12-23T21:17:53.771505+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "morning-report://yaroslavl/2026-12-24",
+      "normalized_url": "morning-report://yaroslavl/2026-12-24",
+      "guid": "greem-motor-6842ab6627203d8eede65474",
+      "title": "Дороги и погода в Ярославле 2026-12-24",
+      "tokens": [
+        "дорог",
+        "погод",
+        "ярослав",
+        "2026-12",
+        "24"
+      ],
+      "category": "morning",
+      "vk_post_id": 238,
+      "published_at": "2026-12-24T12:22:47.564906+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://motor.ru/news/avtoekspert-perechislil-zvuki-v-mashine-grozyashie-dorogim-remontom-24-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/avtoekspert-perechislil-zvuki-v-mashine-grozyashie-dorogim-remontom-24-12-2026.htm",
+      "guid": "https://motor.ru/news/avtoekspert-perechislil-zvuki-v-mashine-grozyashie-dorogim-remontom-24-12-2026.htm",
+      "title": "Автоэксперт перечислил звуки в машине, грозящие дорогим ремонтом",
+      "tokens": [
+        "автоэкс",
+        "перечис",
+        "звук",
+        "машин",
+        "грозящ",
+        "дорогим",
+        "ремонт"
+      ],
+      "category": "tip",
+      "vk_post_id": 239,
       "photo_attached": false,
-      "published_at": "2026-12-23T21:17:53.771505+00:00"
+      "published_at": "2026-12-24T12:23:02.380328+00:00"
     }
   ]
 }
