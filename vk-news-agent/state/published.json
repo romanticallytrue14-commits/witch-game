@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 58,
+  "total_posts": 60,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1108,8 +1108,50 @@
       ],
       "category": "local_76",
       "vk_post_id": 241,
+      "published_at": "2026-12-24T21:16:17.543252+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "morning-report://yaroslavl/2026-12-25",
+      "normalized_url": "morning-report://yaroslavl/2026-12-25",
+      "guid": "greem-motor-93ae29536d70a3b346ee8730",
+      "title": "Дороги и погода в Ярославле 2026-12-25",
+      "tokens": [
+        "дорог",
+        "погод",
+        "ярослав",
+        "2026-12",
+        "25"
+      ],
+      "category": "morning",
+      "vk_post_id": 242,
+      "published_at": "2026-12-25T12:08:23.667130+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://5koleso.ru/articles/novosti/baic-vypustil-5-metrovyj-vnedorozhnik-po-czene-lada-iskra-startovali-prodazhi-benzinovoj-versii-taitan-5x/",
+      "normalized_url": "https://5koleso.ru/articles/novosti/baic-vypustil-5-metrovyj-vnedorozhnik-po-czene-lada-iskra-startovali-prodazhi-benzinovoj-versii-taitan-5x",
+      "guid": "https://5koleso.ru/?p=360720",
+      "title": "BAIC выпустил 5-метровый внедорожник по цене Lada Iskra: стартовали продажи бензиновой версии Taitan 5X",
+      "tokens": [
+        "baic",
+        "выпусти",
+        "5-метро",
+        "внедоро",
+        "цен",
+        "lada",
+        "iskra",
+        "стартов",
+        "продаж",
+        "бензино",
+        "верси",
+        "taitan",
+        "5x"
+      ],
+      "category": "news",
+      "vk_post_id": 243,
       "photo_attached": false,
-      "published_at": "2026-12-24T21:16:17.543252+00:00"
+      "published_at": "2026-12-25T12:08:38.264990+00:00"
     }
   ]
 }
