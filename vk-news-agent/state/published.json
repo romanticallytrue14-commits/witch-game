@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 61,
+  "total_posts": 62,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1171,8 +1171,31 @@
       ],
       "category": "news",
       "vk_post_id": 244,
+      "published_at": "2026-12-25T17:14:08.035310+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://5koleso.ru/novosti-kompaniy/ispytanie-morozom-v-60-c-rossijskij-brend-esteo-ustanovil-mirovoj-rekord-po-ekspluataczii-gibridnyh-avtomobilej/",
+      "normalized_url": "https://5koleso.ru/novosti-kompaniy/ispytanie-morozom-v-60-c-rossijskij-brend-esteo-ustanovil-mirovoj-rekord-po-ekspluataczii-gibridnyh-avtomobilej",
+      "guid": "https://5koleso.ru/?p=360743",
+      "title": "Испытание морозом в минус 60 градусов: в России установлен мировой рекорд для гибридных автомобилей",
+      "tokens": [
+        "испытан",
+        "мороз",
+        "минус",
+        "60",
+        "градус",
+        "росси",
+        "установ",
+        "мировой",
+        "рекорд",
+        "гибридн",
+        "автомоб"
+      ],
+      "category": "news",
+      "vk_post_id": 245,
       "photo_attached": false,
-      "published_at": "2026-12-25T17:14:08.035310+00:00"
+      "published_at": "2026-12-25T21:17:35.149150+00:00"
     }
   ]
 }
