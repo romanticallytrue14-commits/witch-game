@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 60,
+  "total_posts": 61,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1150,8 +1150,29 @@
       ],
       "category": "news",
       "vk_post_id": 243,
+      "published_at": "2026-12-25T12:08:38.264990+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://5koleso.ru/articles/novosti/cheri-vozvrashhaet-nazvanie-modeli-iz-nulevyh-raskryt-krossover-chery-qq5/",
+      "normalized_url": "https://5koleso.ru/articles/novosti/cheri-vozvrashhaet-nazvanie-modeli-iz-nulevyh-raskryt-krossover-chery-qq5",
+      "guid": "https://5koleso.ru/?p=360732",
+      "title": "«Чери» возвращает название модели из нулевых: раскрыт кроссовер Chery QQ5",
+      "tokens": [
+        "чер",
+        "возвращ",
+        "назван",
+        "моде",
+        "нулевых",
+        "раскрыт",
+        "кроссов",
+        "chery",
+        "qq5"
+      ],
+      "category": "news",
+      "vk_post_id": 244,
       "photo_attached": false,
-      "published_at": "2026-12-25T12:08:38.264990+00:00"
+      "published_at": "2026-12-25T17:14:08.035310+00:00"
     }
   ]
 }
