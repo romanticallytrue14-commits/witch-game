@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 62,
+  "total_posts": 64,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1194,8 +1194,44 @@
       ],
       "category": "news",
       "vk_post_id": 245,
+      "published_at": "2026-12-25T21:17:35.149150+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "morning-report://yaroslavl/2026-12-26",
+      "normalized_url": "morning-report://yaroslavl/2026-12-26",
+      "guid": "greem-motor-77fc85dcbe3794fcb3a3565e",
+      "title": "Дороги и погода в Ярославле 2026-12-26",
+      "tokens": [
+        "дорог",
+        "погод",
+        "ярослав",
+        "2026-12",
+        "26"
+      ],
+      "category": "morning",
+      "vk_post_id": 246,
+      "published_at": "2026-12-26T11:38:10.440592+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://76.ru/text/winter/2026/12/25/76857532/",
+      "normalized_url": "https://76.ru/text/winter/2026/12/25/76857532",
+      "guid": "76857532",
+      "title": "Ярославцев предупредили о мокром снеге и гололедице: свежий прогноз",
+      "tokens": [
+        "ярослав",
+        "предупр",
+        "мокр",
+        "снег",
+        "гололед",
+        "свеж",
+        "прогноз"
+      ],
+      "category": "local_76",
+      "vk_post_id": 247,
       "photo_attached": false,
-      "published_at": "2026-12-25T21:17:35.149150+00:00"
+      "published_at": "2026-12-26T11:38:26.261806+00:00"
     }
   ]
 }
