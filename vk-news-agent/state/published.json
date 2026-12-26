@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 65,
+  "total_posts": 66,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1251,8 +1251,32 @@
       ],
       "category": "local_76",
       "vk_post_id": 248,
+      "published_at": "2026-12-26T16:18:37.117471+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://5koleso.ru/articles/novosti/rossiya-perestala-byt-glavnym-rynkom-dlya-kitajczev-geely-i-great-wall-idut-v-latinskuyu-ameriku-i-evropu/",
+      "normalized_url": "https://5koleso.ru/articles/novosti/rossiya-perestala-byt-glavnym-rynkom-dlya-kitajczev-geely-i-great-wall-idut-v-latinskuyu-ameriku-i-evropu",
+      "guid": "https://5koleso.ru/?p=360766",
+      "title": "Россия перестала быть главным рынком для китайцев: Geely и Great Wall идут в Латинскую Америку и Европу",
+      "tokens": [
+        "росси",
+        "переста",
+        "главным",
+        "рынк",
+        "китайц",
+        "geely",
+        "great",
+        "wall",
+        "идут",
+        "латинск",
+        "америк",
+        "европ"
+      ],
+      "category": "news",
+      "vk_post_id": 249,
       "photo_attached": false,
-      "published_at": "2026-12-26T16:18:37.117471+00:00"
+      "published_at": "2026-12-26T20:06:06.705584+00:00"
     }
   ]
 }
