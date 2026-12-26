@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 64,
+  "total_posts": 65,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1230,8 +1230,29 @@
       ],
       "category": "local_76",
       "vk_post_id": 247,
+      "published_at": "2026-12-26T11:38:26.261806+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://76.ru/text/incidents/2026/12/26/76860588/",
+      "normalized_url": "https://76.ru/text/incidents/2026/12/26/76860588",
+      "guid": "76860588",
+      "title": "«Дорога коварная»: автобус и четыре автомобиля столкнулись на крупном проспекте в Ярославле",
+      "tokens": [
+        "дорог",
+        "коварн",
+        "автобус",
+        "четыр",
+        "автомоб",
+        "столкну",
+        "крупн",
+        "проспек",
+        "ярослав"
+      ],
+      "category": "local_76",
+      "vk_post_id": 248,
       "photo_attached": false,
-      "published_at": "2026-12-26T11:38:26.261806+00:00"
+      "published_at": "2026-12-26T16:18:37.117471+00:00"
     }
   ]
 }
