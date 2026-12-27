@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 66,
+  "total_posts": 68,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1275,8 +1275,40 @@
       ],
       "category": "news",
       "vk_post_id": 249,
+      "published_at": "2026-12-26T20:06:06.705584+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "morning-report://yaroslavl/2026-12-27",
+      "normalized_url": "morning-report://yaroslavl/2026-12-27",
+      "guid": "greem-motor-8aaf08eed667e33d1adc8ef1",
+      "title": "Дороги и погода в Ярославле 2026-12-27",
+      "tokens": [
+        "дорог",
+        "погод",
+        "ярослав",
+        "2026-12",
+        "27"
+      ],
+      "category": "morning",
+      "vk_post_id": 250,
+      "published_at": "2026-12-27T11:44:56.278729+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://motor.ru/news/pochti-vse-avtozavody-v-rossii-reanimirovany-27-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/pochti-vse-avtozavody-v-rossii-reanimirovany-27-12-2026.htm",
+      "guid": "https://motor.ru/news/pochti-vse-avtozavody-v-rossii-reanimirovany-27-12-2026.htm",
+      "title": "Почти все автозаводы в России реанимированы",
+      "tokens": [
+        "автозав",
+        "росси",
+        "реаними"
+      ],
+      "category": "news",
+      "vk_post_id": 251,
       "photo_attached": false,
-      "published_at": "2026-12-26T20:06:06.705584+00:00"
+      "published_at": "2026-12-27T11:45:16.506200+00:00"
     }
   ]
 }
