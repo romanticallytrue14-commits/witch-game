@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 69,
+  "total_posts": 70,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1325,8 +1325,29 @@
       ],
       "category": "news",
       "vk_post_id": 252,
+      "published_at": "2026-12-27T16:56:53.731720+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://5koleso.ru/vopros-otvet/polnyj-privod-ili-horoshie-shiny-vo-chto-luchshe-vlozhitsya-dlya-komfortnoj-ezdy-zimoj/",
+      "normalized_url": "https://5koleso.ru/vopros-otvet/polnyj-privod-ili-horoshie-shiny-vo-chto-luchshe-vlozhitsya-dlya-komfortnoj-ezdy-zimoj",
+      "guid": "https://5koleso.ru/?p=360936",
+      "title": "Полный привод или хорошие шины: во что лучше вложиться для комфортной езды зимой?",
+      "tokens": [
+        "полн",
+        "привод",
+        "хорош",
+        "шины",
+        "лучш",
+        "вложить",
+        "комфорт",
+        "езд",
+        "зимой"
+      ],
+      "category": "news",
+      "vk_post_id": 253,
       "photo_attached": false,
-      "published_at": "2026-12-27T16:56:53.731720+00:00"
+      "published_at": "2026-12-27T20:37:46.776627+00:00"
     }
   ]
 }
