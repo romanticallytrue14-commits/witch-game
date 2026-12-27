@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 68,
+  "total_posts": 69,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1307,8 +1307,26 @@
       ],
       "category": "news",
       "vk_post_id": 251,
+      "published_at": "2026-12-27T11:45:16.506200+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://5koleso.ru/vopros-otvet/shtrafy-s-kamery-est-a-foto-v-prilozhenii-net-eto-voobshhe-zakonno/",
+      "normalized_url": "https://5koleso.ru/vopros-otvet/shtrafy-s-kamery-est-a-foto-v-prilozhenii-net-eto-voobshhe-zakonno",
+      "guid": "https://5koleso.ru/?p=360948",
+      "title": "Штрафы с камеры есть, а фото в приложении нет: это, вообще, законно?",
+      "tokens": [
+        "штраф",
+        "камер",
+        "фот",
+        "приложе",
+        "вообщ",
+        "закон"
+      ],
+      "category": "news",
+      "vk_post_id": 252,
       "photo_attached": false,
-      "published_at": "2026-12-27T11:45:16.506200+00:00"
+      "published_at": "2026-12-27T16:56:53.731720+00:00"
     }
   ]
 }
