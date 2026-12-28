@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 70,
+  "total_posts": 72,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1346,8 +1346,46 @@
       ],
       "category": "news",
       "vk_post_id": 253,
+      "published_at": "2026-12-27T20:37:46.776627+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "morning-report://yaroslavl/2026-12-28",
+      "normalized_url": "morning-report://yaroslavl/2026-12-28",
+      "guid": "greem-motor-fcecf3e9cda792f8cf78b57b",
+      "title": "Дороги и погода в Ярославле 2026-12-28",
+      "tokens": [
+        "дорог",
+        "погод",
+        "ярослав",
+        "2026-12",
+        "28"
+      ],
+      "category": "morning",
+      "vk_post_id": 254,
+      "published_at": "2026-12-28T14:09:31.028051+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://motor.ru/news/avtoyurist-voropaev-perechislil-shest-glavnykh-riskov-pri-pokupke-mashiny-s-ruk-28-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/avtoyurist-voropaev-perechislil-shest-glavnykh-riskov-pri-pokupke-mashiny-s-ruk-28-12-2026.htm",
+      "guid": "https://motor.ru/news/avtoyurist-voropaev-perechislil-shest-glavnykh-riskov-pri-pokupke-mashiny-s-ruk-28-12-2026.htm",
+      "title": "Автоюрист Воропаев перечислил шесть главных рисков при покупке машины с рук",
+      "tokens": [
+        "автоюри",
+        "воропа",
+        "перечис",
+        "шес",
+        "главных",
+        "риск",
+        "покупк",
+        "маши",
+        "рук"
+      ],
+      "category": "news",
+      "vk_post_id": 255,
       "photo_attached": false,
-      "published_at": "2026-12-27T20:37:46.776627+00:00"
+      "published_at": "2026-12-28T14:10:49.256898+00:00"
     }
   ]
 }
