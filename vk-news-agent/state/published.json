@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 72,
+  "total_posts": 73,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1384,8 +1384,27 @@
       ],
       "category": "news",
       "vk_post_id": 255,
+      "published_at": "2026-12-28T14:10:49.256898+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://motor.ru/reports/chery-arrizo-7-tarif-ekonom-za-860-tysyach-rublei.htm",
+      "normalized_url": "https://motor.ru/reports/chery-arrizo-7-tarif-ekonom-za-860-tysyach-rublei.htm",
+      "guid": "https://motor.ru/reports/chery-arrizo-7-tarif-ekonom-za-860-tysyach-rublei.htm",
+      "title": "Chery Arrizo 7: тариф «эконом» за 860 тысяч рублей",
+      "tokens": [
+        "chery",
+        "arrizo",
+        "тариф",
+        "экон",
+        "860",
+        "тысяч",
+        "рубл"
+      ],
+      "category": "news",
+      "vk_post_id": 256,
       "photo_attached": false,
-      "published_at": "2026-12-28T14:10:49.256898+00:00"
+      "published_at": "2026-12-28T20:49:26.504621+00:00"
     }
   ]
 }
