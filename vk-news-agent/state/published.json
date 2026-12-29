@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 74,
+  "total_posts": 76,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1425,8 +1425,43 @@
       ],
       "category": "news",
       "vk_post_id": 257,
+      "published_at": "2026-12-29T00:37:12.815441+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "morning-report://yaroslavl/2026-12-29",
+      "normalized_url": "morning-report://yaroslavl/2026-12-29",
+      "guid": "greem-motor-0c916245857fccab8dc4fcdc",
+      "title": "Дороги и погода в Ярославле 2026-12-29",
+      "tokens": [
+        "дорог",
+        "погод",
+        "ярослав",
+        "2026-12",
+        "29"
+      ],
+      "category": "morning",
+      "vk_post_id": 258,
+      "published_at": "2026-12-29T13:28:17.544218+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://motor.ru/news/yurist-obyasnil-kak-vernut-prosrochennuyu-skidku-na-shtraf-gibdd-29-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/yurist-obyasnil-kak-vernut-prosrochennuyu-skidku-na-shtraf-gibdd-29-12-2026.htm",
+      "guid": "https://motor.ru/news/yurist-obyasnil-kak-vernut-prosrochennuyu-skidku-na-shtraf-gibdd-29-12-2026.htm",
+      "title": "Юрист объяснил, как вернуть просроченную скидку на штраф ГИБДД",
+      "tokens": [
+        "юрист",
+        "верну",
+        "просроч",
+        "скидк",
+        "штраф",
+        "гибдд"
+      ],
+      "category": "news",
+      "vk_post_id": 259,
       "photo_attached": false,
-      "published_at": "2026-12-29T00:37:12.815441+00:00"
+      "published_at": "2026-12-29T13:29:39.010449+00:00"
     }
   ]
 }
