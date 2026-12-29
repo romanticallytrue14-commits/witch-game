@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 76,
+  "total_posts": 77,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1460,8 +1460,28 @@
       ],
       "category": "news",
       "vk_post_id": 259,
+      "published_at": "2026-12-29T13:29:39.010449+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://motor.ru/news/avilon-perechislil-5-uyazvimykh-mest-v-avtomobile-kotorye-razrushayut-reagenty-29-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/avilon-perechislil-5-uyazvimykh-mest-v-avtomobile-kotorye-razrushayut-reagenty-29-12-2026.htm",
+      "guid": "https://motor.ru/news/avilon-perechislil-5-uyazvimykh-mest-v-avtomobile-kotorye-razrushayut-reagenty-29-12-2026.htm",
+      "title": "Авилон перечислил 5 уязвимых мест в автомобиле, которые разрушают реагенты",
+      "tokens": [
+        "авилон",
+        "перечис",
+        "уязвимы",
+        "мест",
+        "автомоб",
+        "котор",
+        "разруша",
+        "реагент"
+      ],
+      "category": "local_76",
+      "vk_post_id": 260,
       "photo_attached": false,
-      "published_at": "2026-12-29T13:29:39.010449+00:00"
+      "published_at": "2026-12-29T17:57:51.978984+00:00"
     }
   ]
 }
