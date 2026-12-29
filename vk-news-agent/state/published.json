@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 73,
+  "total_posts": 74,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1403,8 +1403,30 @@
       ],
       "category": "news",
       "vk_post_id": 256,
+      "published_at": "2026-12-28T20:49:26.504621+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://motor.ru/news/v-rossii-nachalis-prodazhi-elektricheskogo-khetchbeka-geely-ex2-po-cene-ot-3-mln-rublei-28-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/v-rossii-nachalis-prodazhi-elektricheskogo-khetchbeka-geely-ex2-po-cene-ot-3-mln-rublei-28-12-2026.htm",
+      "guid": "https://motor.ru/news/v-rossii-nachalis-prodazhi-elektricheskogo-khetchbeka-geely-ex2-po-cene-ot-3-mln-rublei-28-12-2026.htm",
+      "title": "В России начались продажи электрического хетчбэка Geely EX2 по цене от 3 млн рублей",
+      "tokens": [
+        "росси",
+        "началис",
+        "продаж",
+        "электри",
+        "хетчбэк",
+        "geely",
+        "ex2",
+        "цен",
+        "млн",
+        "рубл"
+      ],
+      "category": "news",
+      "vk_post_id": 257,
       "photo_attached": false,
-      "published_at": "2026-12-28T20:49:26.504621+00:00"
+      "published_at": "2026-12-29T00:37:12.815441+00:00"
     }
   ]
 }
