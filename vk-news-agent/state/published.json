@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 77,
+  "total_posts": 78,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1480,8 +1480,29 @@
       ],
       "category": "local_76",
       "vk_post_id": 260,
+      "published_at": "2026-12-29T17:57:51.978984+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://www.kolesa.ru/news/vozrozdennyi-sedan-chery-arrizo-7-vyxodit-na-rynok-versii-bolse-ceny-nize",
+      "normalized_url": "https://kolesa.ru/news/vozrozdennyi-sedan-chery-arrizo-7-vyxodit-na-rynok-versii-bolse-ceny-nize",
+      "guid": "https://www.kolesa.ru/news/vozrozdennyi-sedan-chery-arrizo-7-vyxodit-na-rynok-versii-bolse-ceny-nize",
+      "title": "Возрождённый седан Chery Arrizo 7 выходит на рынок: версий – больше, цены – ниже",
+      "tokens": [
+        "возрожд",
+        "седан",
+        "chery",
+        "arrizo",
+        "выходит",
+        "рынок",
+        "верс",
+        "цены",
+        "ниж"
+      ],
+      "category": "news",
+      "vk_post_id": 261,
       "photo_attached": false,
-      "published_at": "2026-12-29T17:57:51.978984+00:00"
+      "published_at": "2026-12-29T22:13:01.281768+00:00"
     }
   ]
 }
