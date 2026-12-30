@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 80,
+  "total_posts": 81,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1536,8 +1536,30 @@
       ],
       "category": "local_76",
       "vk_post_id": 263,
+      "published_at": "2026-12-30T12:48:27.098598+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://motor.ru/news/rossiyanam-nazvali-tri-dorozhnye-lovushki-v-kotorykh-neznanie-zakonov-grozit-poterei-prav-i-mashiny-30-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/rossiyanam-nazvali-tri-dorozhnye-lovushki-v-kotorykh-neznanie-zakonov-grozit-poterei-prav-i-mashiny-30-12-2026.htm",
+      "guid": "https://motor.ru/news/rossiyanam-nazvali-tri-dorozhnye-lovushki-v-kotorykh-neznanie-zakonov-grozit-poterei-prav-i-mashiny-30-12-2026.htm",
+      "title": "Россиянам назвали три дорожные ловушки, в которых незнание законов грозит потерей прав и машины",
+      "tokens": [
+        "россиян",
+        "дорожн",
+        "ловушк",
+        "которых",
+        "незнан",
+        "закон",
+        "грозит",
+        "потер",
+        "прав",
+        "маши"
+      ],
+      "category": "news",
+      "vk_post_id": 264,
       "photo_attached": false,
-      "published_at": "2026-12-30T12:48:27.098598+00:00"
+      "published_at": "2026-12-30T22:42:40.869497+00:00"
     }
   ]
 }
