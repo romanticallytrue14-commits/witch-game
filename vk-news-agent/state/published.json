@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 78,
+  "total_posts": 80,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1501,8 +1501,43 @@
       ],
       "category": "news",
       "vk_post_id": 261,
+      "published_at": "2026-12-29T22:13:01.281768+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "morning-report://yaroslavl/2026-12-30",
+      "normalized_url": "morning-report://yaroslavl/2026-12-30",
+      "guid": "greem-motor-4dd692420f8b0db9156da516",
+      "title": "Дороги и погода в Ярославле 2026-12-30",
+      "tokens": [
+        "дорог",
+        "погод",
+        "ярослав",
+        "2026-12",
+        "30"
+      ],
+      "category": "morning",
+      "vk_post_id": 262,
+      "published_at": "2026-12-30T12:46:45.528684+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://76.ru/text/gorod/2026/12/29/76868407/",
+      "normalized_url": "https://76.ru/text/gorod/2026/12/29/76868407",
+      "guid": "76868407",
+      "title": "«Были пассажиры». В Ярославле водитель грузовика влетел в трамвай",
+      "tokens": [
+        "пассажи",
+        "ярослав",
+        "водител",
+        "грузови",
+        "влетел",
+        "трамвай"
+      ],
+      "category": "local_76",
+      "vk_post_id": 263,
       "photo_attached": false,
-      "published_at": "2026-12-29T22:13:01.281768+00:00"
+      "published_at": "2026-12-30T12:48:27.098598+00:00"
     }
   ]
 }
