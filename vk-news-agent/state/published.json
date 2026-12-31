@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 84,
+  "total_posts": 85,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1615,8 +1615,29 @@
       ],
       "category": "tip",
       "vk_post_id": 268,
+      "published_at": "2026-12-31T17:53:00.366247+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://5koleso.ru/articles/novosti/toyota-ispolzuet-opyt-kitajczev-ona-sozdaet-novuyu-platformu-dlya-deshevyh-avto/",
+      "normalized_url": "https://5koleso.ru/articles/novosti/toyota-ispolzuet-opyt-kitajczev-ona-sozdaet-novuyu-platformu-dlya-deshevyh-avto",
+      "guid": "https://5koleso.ru/?p=361336",
+      "title": "Toyota использует опыт китайцев: она создает новую платформу для дешевых авто",
+      "tokens": [
+        "toyota",
+        "использ",
+        "опыт",
+        "китайц",
+        "создает",
+        "нов",
+        "платфор",
+        "дешевых",
+        "авт"
+      ],
+      "category": "news",
+      "vk_post_id": 269,
       "photo_attached": false,
-      "published_at": "2026-12-31T17:53:00.366247+00:00"
+      "published_at": "2026-12-31T21:52:30.365702+00:00"
     }
   ]
 }
