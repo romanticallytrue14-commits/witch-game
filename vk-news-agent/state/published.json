@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 81,
+  "total_posts": 83,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1558,8 +1558,44 @@
       ],
       "category": "news",
       "vk_post_id": 264,
+      "published_at": "2026-12-30T22:42:40.869497+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "morning-report://yaroslavl/2026-12-31",
+      "normalized_url": "morning-report://yaroslavl/2026-12-31",
+      "guid": "greem-motor-822ccf63b99795d412034bc0",
+      "title": "Дороги и погода в Ярославле 2026-12-31",
+      "tokens": [
+        "дорог",
+        "погод",
+        "ярослав",
+        "2026-12",
+        "31"
+      ],
+      "category": "morning",
+      "vk_post_id": 266,
+      "published_at": "2026-12-31T13:01:34.809058+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://motor.ru/news/avtoyurist-voropaev-rasskazal-chem-grozit-zapusk-feierverkov-iz-dvizhushegosya-avtomobilya-31-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/avtoyurist-voropaev-rasskazal-chem-grozit-zapusk-feierverkov-iz-dvizhushegosya-avtomobilya-31-12-2026.htm",
+      "guid": "https://motor.ru/news/avtoyurist-voropaev-rasskazal-chem-grozit-zapusk-feierverkov-iz-dvizhushegosya-avtomobilya-31-12-2026.htm",
+      "title": "Автоюрист Воропаев рассказал, чем грозит запуск фейерверков из движущегося автомобиля",
+      "tokens": [
+        "автоюри",
+        "воропа",
+        "грозит",
+        "запуск",
+        "фейерве",
+        "движуще",
+        "автомоб"
+      ],
+      "category": "news",
+      "vk_post_id": 267,
       "photo_attached": false,
-      "published_at": "2026-12-30T22:42:40.869497+00:00"
+      "published_at": "2026-12-31T13:02:57.381127+00:00"
     }
   ]
 }
