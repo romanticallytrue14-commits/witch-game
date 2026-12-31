@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 83,
+  "total_posts": 84,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1594,8 +1594,29 @@
       ],
       "category": "news",
       "vk_post_id": 267,
+      "published_at": "2026-12-31T13:02:57.381127+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://motor.ru/news/avtoekspert-rogov-perechislil-samye-vygodnye-dlya-vvoza-mashiny-iz-kitaya-v-2027-godu-31-12-2026.htm",
+      "normalized_url": "https://motor.ru/news/avtoekspert-rogov-perechislil-samye-vygodnye-dlya-vvoza-mashiny-iz-kitaya-v-2027-godu-31-12-2026.htm",
+      "guid": "https://motor.ru/news/avtoekspert-rogov-perechislil-samye-vygodnye-dlya-vvoza-mashiny-iz-kitaya-v-2027-godu-31-12-2026.htm",
+      "title": "Автоэксперт Рогов перечислил самые выгодные для ввоза машины из Китая в 2027 году",
+      "tokens": [
+        "автоэкс",
+        "рог",
+        "перечис",
+        "сам",
+        "выгодн",
+        "ввоз",
+        "маши",
+        "кит",
+        "2027"
+      ],
+      "category": "tip",
+      "vk_post_id": 268,
       "photo_attached": false,
-      "published_at": "2026-12-31T13:02:57.381127+00:00"
+      "published_at": "2026-12-31T17:53:00.366247+00:00"
     }
   ]
 }
