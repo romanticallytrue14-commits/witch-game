@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 87,
+  "total_posts": 88,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1673,8 +1673,27 @@
       ],
       "category": "news",
       "vk_post_id": 271,
+      "published_at": "2027-01-01T13:37:44.492674+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://motor.ru/stories/chto-sluchilos-s-rossiiskim-avtorynkom-i-avtopromom.htm",
+      "normalized_url": "https://motor.ru/stories/chto-sluchilos-s-rossiiskim-avtorynkom-i-avtopromom.htm",
+      "guid": "https://motor.ru/stories/chto-sluchilos-s-rossiiskim-avtorynkom-i-avtopromom.htm",
+      "title": "Журнал Motor назвал главные автомобильные тренды в России в 2026 году",
+      "tokens": [
+        "журнал",
+        "motor",
+        "главн",
+        "автомоб",
+        "тренд",
+        "росси",
+        "2026"
+      ],
+      "category": "news",
+      "vk_post_id": 272,
       "photo_attached": false,
-      "published_at": "2027-01-01T13:37:44.492674+00:00"
+      "published_at": "2027-01-01T18:10:41.421409+00:00"
     }
   ]
 }
