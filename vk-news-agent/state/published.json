@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 88,
+  "total_posts": 89,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1692,8 +1692,27 @@
       ],
       "category": "news",
       "vk_post_id": 272,
+      "published_at": "2027-01-01T18:10:41.421409+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://5koleso.ru/avtopark/avtobusy/novogodnij-marshrut-kak-ukrashayut-obshhestvennyj-transport-k-zimnim-prazdnikam/",
+      "normalized_url": "https://5koleso.ru/avtopark/avtobusy/novogodnij-marshrut-kak-ukrashayut-obshhestvennyj-transport-k-zimnim-prazdnikam",
+      "guid": "https://5koleso.ru/?p=361345",
+      "title": "Новогодний маршрут: как украшают общественный транспорт к зимним  праздникам",
+      "tokens": [
+        "новогод",
+        "маршрут",
+        "украшаю",
+        "обществ",
+        "транспо",
+        "зимним",
+        "праздни"
+      ],
+      "category": "local_76",
+      "vk_post_id": 273,
       "photo_attached": false,
-      "published_at": "2027-01-01T18:10:41.421409+00:00"
+      "published_at": "2027-01-01T22:16:31.473450+00:00"
     }
   ]
 }
