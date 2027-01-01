@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 85,
+  "total_posts": 87,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1636,8 +1636,45 @@
       ],
       "category": "news",
       "vk_post_id": 269,
+      "published_at": "2026-12-31T21:52:30.365702+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "morning-report://yaroslavl/2027-01-01",
+      "normalized_url": "morning-report://yaroslavl/2027-01-01",
+      "guid": "greem-motor-9cfd05c469fd2855670c4298",
+      "title": "Дороги и погода в Ярославле 2027-01-01",
+      "tokens": [
+        "дорог",
+        "погод",
+        "ярослав",
+        "2027-01",
+        "01"
+      ],
+      "category": "morning",
+      "vk_post_id": 270,
+      "published_at": "2027-01-01T13:36:22.575049+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://motor.ru/news/vrach-lopatin-nazval-pyat-glavnykh-riskov-pokhmelnogo-vozhdeniya-avtomobilya-01-01-2027.htm",
+      "normalized_url": "https://motor.ru/news/vrach-lopatin-nazval-pyat-glavnykh-riskov-pokhmelnogo-vozhdeniya-avtomobilya-01-01-2027.htm",
+      "guid": "https://motor.ru/news/vrach-lopatin-nazval-pyat-glavnykh-riskov-pokhmelnogo-vozhdeniya-avtomobilya-01-01-2027.htm",
+      "title": "Врач Лопатин назвал пять главных рисков похмельного вождения автомобиля",
+      "tokens": [
+        "врач",
+        "лопатин",
+        "пять",
+        "главных",
+        "риск",
+        "похмель",
+        "вождени",
+        "автомоб"
+      ],
+      "category": "news",
+      "vk_post_id": 271,
       "photo_attached": false,
-      "published_at": "2026-12-31T21:52:30.365702+00:00"
+      "published_at": "2027-01-01T13:37:44.492674+00:00"
     }
   ]
 }
