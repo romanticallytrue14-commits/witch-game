@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 89,
+  "total_posts": 91,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1711,8 +1711,45 @@
       ],
       "category": "local_76",
       "vk_post_id": 273,
+      "published_at": "2027-01-01T22:16:31.473450+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "morning-report://yaroslavl/2027-01-02",
+      "normalized_url": "morning-report://yaroslavl/2027-01-02",
+      "guid": "greem-motor-8f920f32ba91f45e98ba9dc5",
+      "title": "Дороги и погода в Ярославле 2027-01-02",
+      "tokens": [
+        "дорог",
+        "погод",
+        "ярослав",
+        "2027-01",
+        "02"
+      ],
+      "category": "morning",
+      "vk_post_id": 274,
+      "published_at": "2027-01-02T12:09:01.054270+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://motor.ru/news/avtoyurist-voropaev-obyasnil-kogda-voditel-vprave-ne-pokazyvat-bagazhnik-sotrudniku-dps-02-01-2027.htm",
+      "normalized_url": "https://motor.ru/news/avtoyurist-voropaev-obyasnil-kogda-voditel-vprave-ne-pokazyvat-bagazhnik-sotrudniku-dps-02-01-2027.htm",
+      "guid": "https://motor.ru/news/avtoyurist-voropaev-obyasnil-kogda-voditel-vprave-ne-pokazyvat-bagazhnik-sotrudniku-dps-02-01-2027.htm",
+      "title": "Автоюрист Воропаев объяснил, когда водитель вправе не показывать багажник сотруднику ДПС",
+      "tokens": [
+        "автоюри",
+        "воропа",
+        "водител",
+        "вправ",
+        "показыв",
+        "багажни",
+        "сотрудн",
+        "дпс"
+      ],
+      "category": "news",
+      "vk_post_id": 275,
       "photo_attached": false,
-      "published_at": "2027-01-01T22:16:31.473450+00:00"
+      "published_at": "2027-01-02T12:10:25.656327+00:00"
     }
   ]
 }
