@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total_posts": 91,
+  "total_posts": 92,
   "used_evergreen_ids": [],
   "items": [
     {
@@ -1748,8 +1748,29 @@
       ],
       "category": "news",
       "vk_post_id": 275,
+      "published_at": "2027-01-02T12:10:25.656327+00:00",
+      "photo_attached": false
+    },
+    {
+      "url": "https://5koleso.ru/articles/novosti/bez-utilsbora-i-poshlin-kitaj-zahvatil-avtorynok-czeloj-strany-v-otsutstvii-ogranichenij/",
+      "normalized_url": "https://5koleso.ru/articles/novosti/bez-utilsbora-i-poshlin-kitaj-zahvatil-avtorynok-czeloj-strany-v-otsutstvii-ogranichenij",
+      "guid": "https://5koleso.ru/?p=361400",
+      "title": "Без утильсбора и пошлин: Китай захватил авторынок целой страны в отсутствии ограничений",
+      "tokens": [
+        "утильсб",
+        "пошлин",
+        "китай",
+        "захвати",
+        "авторын",
+        "целой",
+        "стра",
+        "отсутст",
+        "огранич"
+      ],
+      "category": "news",
+      "vk_post_id": 276,
       "photo_attached": false,
-      "published_at": "2027-01-02T12:10:25.656327+00:00"
+      "published_at": "2027-01-02T16:56:19.250904+00:00"
     }
   ]
 }
